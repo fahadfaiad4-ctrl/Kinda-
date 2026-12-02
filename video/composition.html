@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>KINDA Motion</title>
+<style>
+@font-face{font-family:Cairo;font-weight:400;src:url(node_modules/@fontsource/cairo/files/cairo-arabic-400-normal.woff2) format("woff2");}
+@font-face{font-family:Cairo;font-weight:700;src:url(node_modules/@fontsource/cairo/files/cairo-arabic-700-normal.woff2) format("woff2");}
+@font-face{font-family:Cairo;font-weight:900;src:url(node_modules/@fontsource/cairo/files/cairo-arabic-900-normal.woff2) format("woff2");}
+@font-face{font-family:CairoL;font-weight:400;src:url(node_modules/@fontsource/cairo/files/cairo-latin-400-normal.woff2) format("woff2");}
+@font-face{font-family:CairoL;font-weight:700;src:url(node_modules/@fontsource/cairo/files/cairo-latin-700-normal.woff2) format("woff2");}
+@font-face{font-family:CairoL;font-weight:900;src:url(node_modules/@fontsource/cairo/files/cairo-latin-900-normal.woff2) format("woff2");}
+:root{--navy:#143549;--navy2:#0d2433;--red:#E92317;--white:#fff;--paper:#F3F5F7;}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--navy)}
+body{font-family:CairoL,Cairo,sans-serif;color:var(--white)}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden}
+.scene{position:absolute;inset:0;will-change:opacity,transform}
+.abs{position:absolute}
+.ltr{direction:ltr}
+
+/* scene 1 */
+#s1{background:radial-gradient(1200px 900px at 50% 40%,#1d4763 0%,var(--navy) 55%,var(--navy2) 100%)}
+.grid{position:absolute;inset:-200px;background-image:linear-gradient(rgba(255,255,255,.05) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.05) 2px,transparent 2px);background-size:120px 120px}
+#s1 .kicker{top:520px;width:100%;text-align:center;font-size:44px;font-weight:700;color:#9fb6c6;letter-spacing:0}
+#s1 .title{top:650px;width:100%;text-align:center;font-weight:900;font-size:170px;line-height:1.35}
+#s1 .title span{display:inline-block}
+#s1 .title .red{color:var(--red)}
+#s1 .bar{top:1150px;right:50%;height:16px;background:var(--red);border-radius:8px;transform:translateX(50%)}
+#s1 .sub{top:1210px;width:100%;text-align:center;font-size:54px;font-weight:700;color:#dbe6ee}
+
+/* scene 2 */
+#s2{background:var(--paper);color:var(--navy)}
+#s2 .head{top:230px;width:100%;text-align:center}
+#s2 .head .t{font-size:92px;font-weight:900}
+#s2 .head .t b{color:var(--red)}
+#s2 .head .s{font-size:40px;font-weight:700;color:#5c7486;margin-top:4px}
+.rail{right:150px;width:14px;border-radius:7px;background:#d5dde3}
+.railfill{right:150px;width:14px;border-radius:7px;background:var(--red)}
+.node{width:58px;height:58px;border-radius:50%;background:#fff;border:8px solid #c4cfd7;right:128px}
+.node.on{border-color:var(--red);background:var(--red)}
+.card{right:230px;width:760px;height:250px;background:#fff;border-radius:36px;box-shadow:0 24px 60px rgba(20,53,73,.14);display:flex;align-items:center;gap:36px;padding:0 44px;direction:rtl}
+.card .ic{flex:none;width:150px;height:150px;border-radius:32px;background:var(--navy);display:flex;align-items:center;justify-content:center}
+.card .ic svg{width:96px;height:96px}
+.card .tx .n{font-size:30px;font-weight:700;color:var(--red)}
+.card .tx .h{font-size:58px;font-weight:900;line-height:1.2}
+.card .tx .d{font-size:34px;font-weight:700;color:#5c7486;line-height:1.35}
+.card .ok{position:absolute;left:34px;top:34px;width:56px;height:56px;border-radius:50%;background:#1aa564;display:flex;align-items:center;justify-content:center}
+.marker{width:120px;height:120px;border-radius:50%;background:var(--red);right:97px;box-shadow:0 0 0 14px rgba(233,35,23,.18),0 16px 40px rgba(233,35,23,.45);display:flex;align-items:center;justify-content:center}
+.marker svg{width:70px;height:70px}
+
+/* scene 3 */
+#s3{background:linear-gradient(170deg,#1b4560 0%,var(--navy) 50%,var(--navy2) 100%)}
+#s3 .t{top:330px;width:100%;text-align:center;font-size:110px;font-weight:900}
+#s3 .t b{color:var(--red)}
+.pill{right:90px;width:900px;height:250px;border-radius:44px;background:rgba(255,255,255,.07);border:3px solid rgba(255,255,255,.12);display:flex;align-items:center;gap:44px;padding:0 50px}
+.pill .ic{flex:none;width:150px;height:150px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center}
+.pill .ic svg{width:88px;height:88px}
+.pill .h{font-size:70px;font-weight:900;line-height:1.2}
+.pill .d{font-size:36px;font-weight:700;color:#a9bfcd}
+
+/* scene 4 */
+#s4{background:var(--navy)}
+#s4 .logo{top:300px;left:50%;width:600px;margin-left:-300px;border-radius:40px;box-shadow:0 40px 90px rgba(0,0,0,.35)}
+#s4 .ar{top:1150px;width:100%;text-align:center;font-size:56px;font-weight:900}
+#s4 .line{top:1260px;left:50%;height:8px;background:var(--red);border-radius:4px;transform:translateX(-50%)}
+#s4 .contact{top:1320px;width:100%;text-align:center;font-size:58px;font-weight:700;line-height:1.55}
+#s4 .contact .w{color:var(--red);font-weight:900}
+.ring{left:50%;top:640px;border:6px solid rgba(233,35,23,.5);border-radius:50%;transform:translate(-50%,-50%)}
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- ===== Scene 1: hook ===== -->
+  <section class="scene" id="s1">
+    <div class="grid" id="s1grid"></div>
+    <div class="abs kicker" id="s1k">KINDA Logistics · كندة للشحن</div>
+    <div class="abs title" id="s1t">
+      <span>كيف</span> <span>تنتقل</span><br><span class="red">شحنتك؟</span>
+    </div>
+    <div class="abs bar" id="s1bar"></div>
+    <div class="abs sub" id="s1sub">من الميناء… إلى باب مخزنك</div>
+  </section>
+
+  <!-- ===== Scene 2: journey ===== -->
+  <section class="scene" id="s2">
+    <div class="abs head" id="s2h">
+      <div class="t">رحلة <b>الشحنة</b></div>
+      <div class="s">٤ خطوات • فريق واحد يتابعها معك</div>
+    </div>
+    <div class="abs rail" id="rail"></div>
+    <div class="abs railfill" id="railfill"></div>
+    <div id="stops"></div>
+    <div class="abs marker" id="marker">
+      <svg viewBox="0 0 64 64" fill="#fff"><path d="M4 18h34v26H4z"/><path d="M38 26h12l10 10v8H38z"/><circle cx="16" cy="48" r="7" fill="#fff" stroke="#E92317" stroke-width="4"/><circle cx="48" cy="48" r="7" fill="#fff" stroke="#E92317" stroke-width="4"/></svg>
+    </div>
+  </section>
+
+  <!-- ===== Scene 3: services ===== -->
+  <section class="scene" id="s3">
+    <div class="abs t" id="s3t">خدمات <b>كندة</b></div>
+    <div id="pills"></div>
+  </section>
+
+  <!-- ===== Scene 4: outro ===== -->
+  <section class="scene" id="s4">
+    <div class="abs ring" id="ring1"></div>
+    <div class="abs ring" id="ring2"></div>
+    <img class="abs logo" id="logo" src="assets/logo-vertical-lockup.png">
+    <div class="abs ar" id="s4ar">كندة للشحن والتخليص والنقل العام</div>
+    <div class="abs line" id="s4line"></div>
+    <div class="abs contact ltr" id="s4c">
+      <div>+964 780 727 1111</div>
+      <div>+964 770 903 1111</div>
+      <div class="w">kinda-log.com</div>
+    </div>
+  </section>
+</div>
+
+<script>
+const ICONS = {
+  ship:`<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M8 40h48l-7 12H15z" fill="#E92317" stroke="#E92317"/><path d="M16 40V28h32v12"/><path d="M24 28V18h16v10"/><path d="M32 18v-8"/><path d="M4 58c5 0 5-3 10-3s5 3 10 3 5-3 10-3 5 3 10 3 5-3 10-3 5 3 6 3"/></svg>`,
+  port:`<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"><rect x="6" y="30" width="24" height="14" fill="#E92317" stroke="#E92317"/><rect x="34" y="30" width="24" height="14"/><rect x="20" y="14" width="24" height="14"/><path d="M4 50h56M12 50v8M52 50v8"/></svg>`,
+  customs:`<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M14 6h26l10 10v42H14z"/><path d="M40 6v10h10"/><path d="M22 28h20M22 36h20M22 44h10"/><circle cx="44" cy="46" r="10" fill="#E92317" stroke="#E92317"/><path d="M39 46l4 4 6-7" stroke="#fff"/></svg>`,
+  truck:`<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"><path d="M4 16h34v28H4z" fill="#E92317" stroke="#E92317"/><path d="M38 26h12l10 10v8H38z"/><circle cx="16" cy="48" r="6" fill="#143549"/><circle cx="48" cy="48" r="6" fill="#143549"/></svg>`,
+  globe:`<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="4"><circle cx="32" cy="32" r="26"/><ellipse cx="32" cy="32" rx="11" ry="26"/><path d="M6 32h52M10 18h44M10 46h44"/></svg>`,
+  stamp:`<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"><path d="M24 8h16v14l8 10H16l8-10z"/><path d="M10 32h44v10H10z"/><path d="M10 52h44"/></svg>`,
+  road:`<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M22 6L10 58M42 6l12 52"/><path d="M32 10v8M32 26v8M32 42v10"/></svg>`,
+};
+const CHECK = `<svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>`;
+
+const STOPS = [
+  {icon:'ship',    h:'الشحن الدولي',     d:'من موانئ العالم إلى العراق'},
+  {icon:'port',    h:'ميناء أم قصر',      d:'وصول الحاوية واستلامها'},
+  {icon:'customs', h:'التخليص الجمركي',   d:'إنجاز المعاملات والأوراق'},
+  {icon:'truck',   h:'التوصيل',           d:'نقل عام لباب مخزنك'},
+];
+const STOP_Y = [540, 880, 1220, 1560];   // card top
+const CARD_H = 250;
+const stopsEl = document.getElementById('stops');
+STOPS.forEach((s,i)=>{
+  stopsEl.insertAdjacentHTML('beforeend',
+    `<div class="abs node" id="node${i}" style="top:${STOP_Y[i]+CARD_H/2-29}px"></div>
+     <div class="abs card" id="card${i}" style="top:${STOP_Y[i]}px">
+       <div class="ic">${ICONS[s.icon]}</div>
+       <div class="tx"><div class="n ltr" style="text-align:right">0${i+1}</div><div class="h">${s.h}</div><div class="d">${s.d}</div></div>
+       <div class="ok" id="ok${i}">${CHECK}</div>
+     </div>`);
+});
+const PILLS = [
+  {icon:'globe', h:'شحن دولي',     d:'بحري • جوي • بري'},
+  {icon:'stamp', h:'تخليص جمركي', d:'في موانئ ومنافذ العراق'},
+  {icon:'road',  h:'نقل عام',      d:'من الميناء لكل المحافظات'},
+];
+const PILL_Y=[620,920,1220];
+const pillsEl=document.getElementById('pills');
+PILLS.forEach((p,i)=>pillsEl.insertAdjacentHTML('beforeend',
+  `<div class="abs pill" id="pill${i}" style="top:${PILL_Y[i]}px"><div class="ic">${ICONS[p.icon]}</div><div><div class="h">${p.h}</div><div class="d">${p.d}</div></div></div>`));
+
+/* ---------- timing helpers ---------- */
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const P=(t,s,d)=>clamp((t-s)/d);
+const outCubic=x=>1-Math.pow(1-x,3);
+const inOutCubic=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const outBack=x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const $=id=>document.getElementById(id);
+const set=(el,o,tf)=>{el.style.opacity=o;if(tf!==undefined)el.style.transform=tf;};
+
+const DURATION = 19;
+const SCENES = [ ['s1',0,3.6], ['s2',3.3,11.9], ['s3',11.6,15.5], ['s4',15.2,DURATION+1] ];
+const T_STOP = [4.5, 6.3, 8.1, 9.9];   // marker arrives at stop i
+
+function render(t){
+  // scene visibility with push transition
+  for(const [id,s,e] of SCENES){
+    const el=$(id);
+    const vin = id==='s1'?1:outCubic(P(t,s,0.5));
+    const vout= 1-inOutCubic(P(t,e-0.3,0.5));
+    const v=Math.min(vin,vout);
+    el.style.display = v<=0.001 ? 'none' : 'block';
+    el.style.opacity = v;
+    const y = (1-vin)*120 - (1-vout)*120;
+    el.style.transform = `translateY(${y}px) scale(${1-(1-vout)*0.04})`;
+  }
+
+  /* --- scene 1 --- */
+  $('s1grid').style.transform=`translateY(${-t*40}px)`;
+  set($('s1k'), outCubic(P(t,0.15,0.5)), `translateY(${(1-outCubic(P(t,0.15,0.5)))*30}px)`);
+  [...$('s1t').querySelectorAll('span')].forEach((sp,i)=>{
+    const k=P(t,0.35+i*0.22,0.55);
+    set(sp, clamp(k*1.6), `translateY(${(1-outBack(k))*90}px) scale(${0.85+0.15*outBack(k)})`);
+  });
+  $('s1bar').style.width = (outCubic(P(t,1.2,0.7))*520)+'px';
+  set($('s1sub'), outCubic(P(t,1.5,0.6)), `translateY(${(1-outCubic(P(t,1.5,0.6)))*40}px)`);
+
+  /* --- scene 2 --- */
+  const hk=outCubic(P(t,3.5,0.6));
+  set($('s2h'),hk,`translateY(${(1-hk)*-40}px)`);
+  const nodeC = i=>STOP_Y[i]+CARD_H/2;
+  const railTop=nodeC(0), railBot=nodeC(3);
+  const rk=outCubic(P(t,3.6,0.8));
+  $('rail').style.top=railTop+'px';
+  $('rail').style.height=((railBot-railTop)*rk)+'px';
+  // marker position
+  let my=nodeC(0);
+  for(let i=0;i<3;i++){
+    const k=inOutCubic(P(t,T_STOP[i]+0.55,T_STOP[i+1]-T_STOP[i]-0.55));
+    if(k>0) my=nodeC(i)+(nodeC(i+1)-nodeC(i))*k;
+  }
+  const mk=outBack(P(t,4.0,0.5));
+  $('marker').style.top=(my-60)+'px';
+  $('marker').style.opacity=clamp(mk);
+  $('marker').style.transform=`scale(${mk}) rotate(${Math.sin(t*10)*2}deg)`;
+  $('railfill').style.top=railTop+'px';
+  $('railfill').style.height=Math.max(0,my-railTop)+'px';
+  STOPS.forEach((_,i)=>{
+    const a=T_STOP[i]-0.15;
+    const ck=P(t,a,0.55);
+    set($('card'+i), clamp(ck*2), `translateX(${(1-outCubic(ck))*-140}px) scale(${0.92+0.08*outBack(ck)})`);
+    $('card'+i).style.opacity = Math.max(0.0, clamp(ck*2));
+    $('node'+i).classList.toggle('on', t>=T_STOP[i]-0.05);
+    const nk=outBack(P(t,T_STOP[i]-0.05,0.35));
+    $('node'+i).style.transform=`scale(${t>=T_STOP[i]-0.05? 0.6+0.4*nk+0.0:1})`;
+    const ok=outBack(P(t,T_STOP[i]+0.35,0.4));
+    $('ok'+i).style.opacity=clamp(ok);
+    $('ok'+i).style.transform=`scale(${ok})`;
+  });
+
+  /* --- scene 3 --- */
+  const tk=outCubic(P(t,11.8,0.6));
+  set($('s3t'),tk,`translateY(${(1-tk)*50}px)`);
+  PILLS.forEach((_,i)=>{
+    const k=P(t,12.2+i*0.35,0.6);
+    set($('pill'+i), clamp(k*1.8), `translateX(${(1-outCubic(k))*300}px)`);
+    const ic=$('pill'+i).querySelector('.ic');
+    ic.style.transform=`scale(${0.5+0.5*outBack(P(t,12.4+i*0.35,0.5))}) rotate(${(1-outCubic(P(t,12.4+i*0.35,0.6)))*-90}deg)`;
+  });
+
+  /* --- scene 4 --- */
+  const lk=P(t,15.4,0.9);
+  set($('logo'), clamp(lk*2), `scale(${0.6+0.4*outBack(lk)}) translateY(${(1-outCubic(lk))*60}px)`);
+  [['ring1',15.5],['ring2',15.9]].forEach(([id,s])=>{
+    const k=P(t,s,1.6); const sz=500+k*700;
+    const el=$(id); el.style.width=el.style.height=sz+'px'; el.style.opacity=(k>0&&k<1)?(1-k):0;
+  });
+  set($('s4ar'), outCubic(P(t,16.1,0.6)), `translateY(${(1-outCubic(P(t,16.1,0.6)))*40}px)`);
+  $('s4line').style.width=(outCubic(P(t,16.4,0.6))*300)+'px';
+  [...$('s4c').children].forEach((c,i)=>{
+    const k=outCubic(P(t,16.6+i*0.2,0.5));
+    c.style.opacity=k; c.style.transform=`translateY(${(1-k)*30}px)`;
+  });
+}
+window.render=render; window.DURATION=DURATION;
+
+// preview mode: open in a browser to watch it loop
+if(!location.search.includes('render')){
+  const t0=performance.now();
+  (function loop(){render(((performance.now()-t0)/1000)%DURATION);requestAnimationFrame(loop)})();
+} else render(0);
+</script>
+</body>
+</html>
