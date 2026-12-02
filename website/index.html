@@ -5,332 +5,544 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
 <title>كندة للشحن والتخليص</title>
-<meta name="description" content="كندة للشحن والتخليص والنقل العام — شحن دولي وداخلي، تخليص جمركي في ميناء أم قصر، ونقل بري من البصرة إلى كل العراق.">
+<meta name="description" content="كندة للشحن والتخليص والنقل العام في البصرة: شحن بحري وجوي وبري إلى العراق، تخليص جمركي في ميناء أم قصر، ونقل الحاويات إلى كل المحافظات.">
+<meta property="og:title" content="KINDA Logistics | كندة للشحن والتخليص والنقل العام">
+<meta property="og:description" content="Shipping, customs clearance at Umm Qasr and inland transport across Iraq.">
+<meta property="og:image" content="assets/hero-port.jpg">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://kinda-log.com/">
 <link rel="icon" href="assets/logo-icon-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"KINDA Logistics","alternateName":"كندة للشحن والتخليص والنقل العام","url":"https://kinda-log.com/","logo":"https://kinda-log.com/assets/logo-icon-mark.png","image":"https://kinda-log.com/assets/hero-port.jpg","email":"info@kinda-log.com","telephone":"+9647807271111","address":[{"@type":"PostalAddress","streetAddress":"Manawi Pasha, opposite SOMO","addressLocality":"Basra","addressCountry":"IQ"},{"@type":"PostalAddress","streetAddress":"Umm Qasr, opposite Rafidain Bank","addressLocality":"Safwan, Basra","addressCountry":"IQ"}],"areaServed":"IQ","knowsAbout":["Freight forwarding","Customs clearance","Container transport","Umm Qasr port"],"contactPoint":[{"@type":"ContactPoint","telephone":"+9647807271111","contactType":"customer service","availableLanguage":["Arabic","English"]},{"@type":"ContactPoint","telephone":"+9647709031111","contactType":"sales"}]}
+</script>
 <style>
-/* VOICE work-facing business site for importers and traders in Iraq
-   IDEA the side of a KINDA shipping container: corrugated navy steel, stencilled white lettering, red ribbon
-   PICTURE a crane lifting a KINDA container off a stack at the Umm Qasr quay, with a ship behind
-   COLOUR navy #143549 dominant, white, red #E92317 accent, container steel #C9D1D6
-   TYPE Readex Pro (Arabic + Latin geometric, matches the KINDA wordmark), weights 300/400/600/700
-   LAYOUT laptop: title and calls on the start side, scene on the end side, both on a corrugated navy wall; phone: title, scene, calls */
+/* VOICE  professional freight forwarder, international buyers and Iraqi importers
+   IDEA   the port at dusk: steel, sodium lights, container colours, a bill of lading
+   PICTURE full-bleed photo of a container terminal at dusk, and a drawn route map from origin ports into Umm Qasr and out to Iraqi cities
+   COLOUR navy #143549 ground, deep #0b2232, white, red #E92317 accent, steel #C9D1D6
+   TYPE   Readex Pro (Arabic + Latin geometric, close to the KINDA wordmark), 300-700
+   LAYOUT laptop: photo hero with title in the start corner and a quote bar docked at its foot; phone: title, calls, quote bar stacked */
 :root{color-scheme:light dark;
---navy:#143549;--red:#E92317;--steel:#C9D1D6;
---bg:light-dark(#ffffff,#0c2231);--ink:light-dark(#143549,#e8eef2);--soft:light-dark(#eef2f4,#112c3e);--line:light-dark(#d5dde2,#244a61);--mute:light-dark(#4a6272,#a9bccb);--wall:light-dark(#143549,#0f2a3b)}
+--navy:#143549;--deep:#0b2232;--red:#E92317;--redd:#c41a10;--steel:#C9D1D6;
+--bg:light-dark(#ffffff,#0a1d2a);--ink:light-dark(#143549,#e9eff3);--soft:light-dark(#f1f4f6,#0f2738);--line:light-dark(#dbe2e7,#21445a);--mute:light-dark(#4d6575,#a7bac8);--card:light-dark(#fff,#112b3d)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Readex Pro",Tahoma,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Readex Pro",Tahoma,Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-img{max-width:100%}
-.band{padding-block:clamp(48px,7vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+img{max-width:100%;display:block}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.band{padding-block:clamp(56px,8vw,112px)}
 .wrap{max-width:1240px;margin-inline:auto}
-h1,h2,h3{line-height:1.2;letter-spacing:0;margin:0;font-weight:700}
-h2{font-size:clamp(28px,3.4vw,40px);max-width:22ch}
-.lead{font-size:18px;color:var(--mute);max-width:60ch;margin:14px 0 0}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:6px;font:600 16px "Readex Pro",sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
-.btn-red{background:var(--red);color:#fff}
-.btn-red:hover{background:#c81c11}
-.btn-line{border-color:currentColor}
-.btn-line:hover{background:rgba(255,255,255,.1)}
-.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+h1,h2,h3{margin:0;line-height:1.2;font-weight:700}
+h2{font-size:clamp(28px,3.4vw,44px);max-width:20ch}
+.lead{font-size:clamp(16px,1.4vw,18px);color:var(--mute);max-width:62ch;margin:16px 0 0}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 48px}
+.ltr{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:4px;font:600 16px "Readex Pro",sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;white-space:nowrap;transition:background .15s}
 .btn svg{width:20px;height:20px;flex:none}
-/* header */
-.top{position:sticky;top:0;z-index:5;background:light-dark(#fff,#0c2231);border-bottom:1px solid var(--line);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.top .wrap{display:flex;align-items:center;gap:24px;min-height:72px}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--redd)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.btn-out{border-color:var(--ink);color:var(--ink)}
+.btn-out:hover{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+/* utility + header */
+.util{background:var(--deep);color:#c5d3dd;font-size:14px}
+.util .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;min-height:40px}
+.util a{text-decoration:none}
+.util a:hover{color:#fff}
+.lang{margin-inline-start:auto;background:none;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:3px;font:500 13px "Readex Pro",sans-serif;padding:4px 12px;cursor:pointer}
+.lang:hover{background:rgba(255,255,255,.12)}
+header.top{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.top .wrap{display:flex;align-items:center;gap:28px;min-height:76px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-.brand img{width:40px;height:49px;object-fit:contain;background:#fff;border-radius:6px}
-.brand b{display:block;font-size:20px;line-height:1;letter-spacing:.04em;font-family:"Readex Pro",sans-serif}
-.brand small{display:block;color:var(--red);font-size:13px;line-height:1.4}
-.nav{display:flex;gap:22px;margin-inline-start:auto;font-size:15px}
-.nav a{text-decoration:none;padding-block:8px}
-.nav a:hover{color:var(--red)}
-.top .btn{white-space:nowrap;min-height:42px;padding:0 16px;font-size:15px}
-@media(max-width:860px){.nav{display:none}.top .btn{margin-inline-start:auto}}
+.brand img{width:38px;height:47px;object-fit:contain}
+.brand b{display:block;font-size:22px;line-height:1;letter-spacing:.06em}
+.brand small{display:block;color:#ff5a4f;font-size:13px;line-height:1.5}
+.nav{display:flex;gap:26px;margin-inline-start:auto;font-size:15px}
+.nav a{text-decoration:none;padding-block:10px;border-bottom:2px solid transparent}
+.nav a:hover{border-color:var(--red)}
+.top .btn{min-height:44px;padding:0 18px;font-size:15px}
+.menu{display:none;background:none;border:0;color:#fff;width:44px;height:44px;cursor:pointer}
+@media(max-width:980px){.nav{display:none}.top .btn{margin-inline-start:auto}.menu{display:grid;place-items:center}
+.nav.open{display:flex;flex-direction:column;position:absolute;inset-inline:0;top:100%;background:var(--navy);padding:8px max(5vw,16px) 20px;gap:0}.nav.open a{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.1)}}
+@media(max-width:460px){.top .btn{display:none}.menu{margin-inline-start:auto}}
 /* hero */
-.hero{background-color:var(--wall);background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 14px,rgba(0,0,0,.12) 14px 18px,rgba(255,255,255,0) 18px 34px);color:#fff;padding-bottom:0;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:end}
-.hero-text{padding-bottom:clamp(48px,7vw,96px)}
-.hero h1{font-size:clamp(36px,5.2vw,64px);line-height:1.15;max-width:13ch}
-.hero p{font-size:clamp(17px,1.6vw,20px);color:#d3dee6;max-width:44ch;margin:20px 0 32px}
+.hero{position:relative;color:#fff;background:var(--deep) url(assets/hero-port.jpg) center 40%/cover no-repeat;min-height:min(88svh,820px);display:grid;align-content:end}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(8,26,38,.96) 0%,rgba(8,26,38,.7) 38%,rgba(8,26,38,.25) 70%,rgba(8,26,38,.45) 100%)}
+.hero .wrap{position:relative;width:100%;padding-top:clamp(80px,12vw,160px)}
+.hero h1{font-size:clamp(38px,5.6vw,76px);line-height:1.1;max-width:14ch;letter-spacing:-.01em}
+.hero p{font-size:clamp(17px,1.6vw,21px);color:#dbe5ec;max-width:46ch;margin:22px 0 32px}
 .calls{display:flex;flex-wrap:wrap;gap:12px}
-.where{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.18);font-size:15px;color:#d3dee6}
-.where b{color:#fff;font-weight:600}
-.scene{position:relative;height:clamp(340px,42vw,540px)}
-.scene svg{position:absolute;inset:0;width:100%;height:100%}
-@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.hero-text{padding-bottom:8px}.scene{order:2;height:300px;margin-inline:calc(-1*max(5vw,16px))}}
+.qbar{margin-top:clamp(40px,6vw,72px);background:#fff;color:var(--navy);border-radius:6px 6px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;align-items:end;gap:0;box-shadow:0 -1px 0 rgba(255,255,255,.1)}
+.qbar label{display:grid;gap:4px;padding:18px 22px;font-size:13px;font-weight:600;color:#5a7282;border-inline-end:1px solid #e1e7eb}
+.qbar select{font:500 17px "Readex Pro",sans-serif;color:var(--navy);border:0;background:transparent;padding:4px 0;width:100%;cursor:pointer}
+.qbar .btn{margin:12px;min-height:56px;padding:0 28px}
+@media(max-width:860px){.qbar{grid-template-columns:1fr 1fr;border-radius:6px;margin-bottom:24px}.qbar label{border-bottom:1px solid #e1e7eb}.qbar label:nth-child(2){border-inline-end:0}.qbar label:nth-child(3){grid-column:1/-1;border-inline-end:0}.qbar .btn{grid-column:1/-1}}
+/* facts strip */
+.facts{background:var(--navy);color:#fff}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.facts div{padding:26px 24px;border-inline-start:1px solid rgba(255,255,255,.12);display:flex;gap:14px;align-items:flex-start}
+.facts div:first-child{border-inline-start:0;padding-inline-start:0}
+.facts svg{width:30px;height:30px;color:#ff5a4f;flex:none;margin-top:2px}
+.facts b{display:block;font-size:17px}
+.facts span{font-size:14px;color:#b9c9d4}
+@media(max-width:900px){.facts .wrap{grid-template-columns:1fr 1fr}.facts div:nth-child(3){border-inline-start:0;padding-inline-start:0}.facts div{padding-inline:0 14px}.facts div+div{padding-inline-start:16px}}
+@media(max-width:520px){.facts .wrap{grid-template-columns:1fr}.facts div,.facts div+div{border-inline-start:0;padding:16px 0;border-top:1px solid rgba(255,255,255,.12)}.facts div:first-child{border-top:0}}
 /* services */
-.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:44px;border-top:3px solid var(--navy)}
-:root[data-theme=dark] .svc,.svc{border-top-color:var(--ink)}
-.svc article{padding:28px 0 8px;padding-inline-end:32px}
-.svc article+article{border-inline-start:1px solid var(--line);padding-inline-start:32px}
-.svc .ico{width:52px;height:52px;color:var(--red)}
-.svc h3{font-size:22px;margin:18px 0 10px}
-.svc p{margin:0 0 14px;color:var(--mute)}
-.svc ul{margin:0;padding:0;list-style:none;font-size:15px}
-.svc li{padding:7px 0;border-top:1px solid var(--line)}
-@media(max-width:820px){.svc{grid-template-columns:1fr}.svc article,.svc article+article{padding-inline:0;border-inline-start:0}.svc article+article{border-top:1px solid var(--line)}}
-/* route */
-.route{background:var(--soft)}
-.track{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:relative}
-.track::before{content:"";position:absolute;top:22px;inset-inline:10% 10%;height:6px;background:repeating-linear-gradient(90deg,var(--red) 0 22px,transparent 22px 30px);border-radius:3px}
-.track li{position:relative;text-align:center;padding-inline:10px}
-.dot{width:50px;height:50px;margin:0 auto 18px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:700;font-size:18px;border:4px solid var(--soft);position:relative}
-.track li:last-child .dot{background:var(--red)}
-.track h3{font-size:18px;margin-bottom:6px}
-.track p{margin:0;font-size:15px;color:var(--mute)}
-@media(max-width:820px){.track{grid-template-columns:1fr;gap:26px}.track::before{inset:22px auto 22px 0;inset-inline-start:22px;width:6px;height:auto;background:repeating-linear-gradient(180deg,var(--red) 0 22px,transparent 22px 30px)}.track li{display:grid;grid-template-columns:50px 1fr;column-gap:18px;text-align:start;padding:0}.dot{margin:0;grid-row:span 2}}
+.svc{display:grid;gap:clamp(40px,6vw,80px);margin-top:clamp(40px,5vw,64px)}
+.row{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.row:nth-child(even) .ph{order:2}
+.ph{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:4px;background:var(--soft)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph .tag{position:absolute;inset-inline-start:0;bottom:0;background:var(--red);color:#fff;font-weight:600;font-size:14px;padding:10px 18px}
+.row h3{font-size:clamp(24px,2.4vw,32px)}
+.row p{color:var(--mute);margin:14px 0 20px;max-width:52ch}
+.ticks{list-style:none;margin:0 0 26px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px}
+.ticks li{display:flex;gap:10px;font-size:15px;line-height:1.5}
+.ticks li::before{content:"";flex:none;width:18px;height:18px;margin-top:2px;border-radius:50%;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' fill='none' stroke='white' stroke-width='2.6'/%3E%3C/svg%3E") center/12px no-repeat}
+.more{font-weight:600;color:var(--red);text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:2px}
+@media(max-width:820px){.row{grid-template-columns:1fr}.row:nth-child(even) .ph{order:0}}
+@media(max-width:480px){.ticks{grid-template-columns:1fr}}
+/* routes */
+.routes{background:var(--deep);color:#fff}
+.routes .lead{color:#b9c9d4}
+.map{margin-top:40px;position:relative;height:clamp(420px,46vw,520px)}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.map text{font-family:"Readex Pro",sans-serif}
+.legend{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:20px;font-size:14px;color:#b9c9d4}
+.legend i{display:inline-block;width:22px;height:4px;vertical-align:middle;margin-inline-end:8px;border-radius:2px}
+/* process */
+.steps{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));counter-reset:s;position:relative}
+.steps::before{content:"";position:absolute;top:27px;inset-inline:10%;height:2px;background:var(--line)}
+.steps li{position:relative;padding-inline:12px;text-align:center}
+.steps .n{width:56px;height:56px;margin:0 auto 20px;border-radius:50%;display:grid;place-items:center;background:var(--bg);border:2px solid var(--navy);color:var(--ink);font-weight:700;font-size:19px;position:relative}
+:root[data-theme=dark] .steps .n{border-color:var(--ink)}
+.steps li:last-child .n{background:var(--red);border-color:var(--red);color:#fff}
+.steps h3{font-size:18px;margin-bottom:8px}
+.steps p{margin:0;font-size:15px;color:var(--mute)}
+@media(max-width:860px){.steps{grid-template-columns:1fr;gap:28px}.steps::before{top:28px;bottom:28px;inset-inline:27px auto;width:2px;height:auto}.steps li{display:grid;grid-template-columns:56px 1fr;column-gap:20px;text-align:start;padding:0}.steps .n{margin:0;grid-row:span 2}}
+/* docs */
+.docs{background:var(--soft)}
+.docs .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.bol{background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.bol header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 22px;background:var(--navy);color:#fff;font-weight:600}
+.bol header span{font-size:13px;font-weight:400;color:#b9c9d4}
+.bol ul{list-style:none;margin:0;padding:6px 22px 14px}
+.bol li{display:grid;grid-template-columns:28px 1fr auto;gap:14px;align-items:start;padding:14px 0;border-bottom:1px dashed var(--line)}
+.bol li:last-child{border-bottom:0}
+.bol li svg{width:24px;height:24px;color:var(--red);margin-top:2px}
+.bol b{display:block;font-size:16px}
+.bol small{display:block;color:var(--mute);font-size:14px;line-height:1.5}
+.bol em{font-style:normal;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:20px;background:light-dark(#e8eef2,#1c3b50);color:var(--ink);white-space:nowrap;margin-top:2px}
+.bol em.req{background:#fde3e1;color:#a5140b}
+.docs-side .ph{aspect-ratio:16/11;margin-top:32px}
+@media(max-width:860px){.docs .wrap{grid-template-columns:1fr}}
 /* why */
-.why .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
-.facts{display:grid;gap:0}
-.facts div{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
-.facts div:first-child{border-top:1px solid var(--line)}
-.facts svg{width:32px;height:32px;color:var(--red);margin-top:4px}
-.facts h3{font-size:18px;margin-bottom:4px}
-.facts p{margin:0;color:var(--mute);font-size:15px}
-@media(max-width:820px){.why .wrap{grid-template-columns:1fr}}
+.why{position:relative;color:#fff;background:var(--navy) url(assets/yard.jpg) center/cover}
+.why::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,34,50,.94),rgba(20,53,73,.86))}
+:root[dir=rtl] .why::before,[dir=rtl] .why::before{background:linear-gradient(270deg,rgba(11,34,50,.94),rgba(20,53,73,.86))}
+.why .wrap{position:relative}
+.why .lead{color:#c5d3dd}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:48px;border-top:1px solid rgba(255,255,255,.2)}
+.grid4 article{padding:28px 28px 8px 0;padding-inline:0 28px}
+.grid4 article+article{border-inline-start:1px solid rgba(255,255,255,.2);padding-inline-start:28px}
+.grid4 svg{width:36px;height:36px;color:#ff5a4f}
+.grid4 h3{font-size:19px;margin:16px 0 8px}
+.grid4 p{margin:0;color:#c5d3dd;font-size:15px}
+@media(max-width:980px){.grid4{grid-template-columns:1fr 1fr}.grid4 article:nth-child(3){border-inline-start:0;padding-inline-start:0}.grid4 article:nth-child(n+3){border-top:1px solid rgba(255,255,255,.2)}}
+@media(max-width:560px){.grid4{grid-template-columns:1fr}.grid4 article,.grid4 article+article{border-inline-start:0;padding-inline:0;border-top:1px solid rgba(255,255,255,.2)}.grid4 article:first-child{border-top:0}}
+/* faq */
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px)}
+details{border-bottom:1px solid var(--line)}
+details:first-child{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:22px 0;font-weight:600;font-size:17px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:14px;height:14px;margin-top:6px;border-inline-end:2.5px solid var(--red);border-bottom:2.5px solid var(--red);transform:rotate(45deg);transition:transform .2s}
+details[open] summary::after{transform:rotate(-135deg);margin-top:12px}
+details p{margin:0 0 22px;color:var(--mute);max-width:62ch}
+@media(max-width:860px){.faq .wrap{grid-template-columns:1fr}}
 /* quote */
-.quote{background-color:var(--wall);background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 14px,rgba(0,0,0,.12) 14px 18px,rgba(255,255,255,0) 18px 34px);color:#fff}
-.quote .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px)}
-.quote .lead{color:#d3dee6}
-.form{background:#fff;color:#143549;border-radius:8px;padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.form label{display:grid;gap:6px;font-size:14px;font-weight:600}
-.form .full{grid-column:1/-1}
-.form input,.form select,.form textarea{font:16px "Readex Pro",sans-serif;color:#143549;background:#fff;border:1.5px solid #b9c6cf;border-radius:6px;padding:11px 12px;width:100%}
-.form textarea{min-height:96px;resize:vertical}
-.form .note{font-size:13px;color:#4a6272;font-weight:400;margin:0}
-.seg{display:flex;flex-wrap:wrap;gap:8px}
-.seg label{display:flex;align-items:center;gap:8px;border:1.5px solid #b9c6cf;border-radius:6px;padding:9px 14px;font-weight:400;cursor:pointer}
-.seg input{width:auto;accent-color:#E92317}
-.seg label:has(input:checked){border-color:#E92317;background:#fdeceb}
-@media(max-width:820px){.quote .wrap{grid-template-columns:1fr}}
-@media(max-width:520px){.form{grid-template-columns:1fr}}
-/* contact */
-.contact .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:40px}
-.contact h3{font-size:16px;color:var(--red);margin-bottom:10px;font-weight:600}
-.contact p{margin:0 0 6px}
+.quote{background:var(--navy);color:#fff}
+.quote .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,72px)}
+.quote .lead{color:#c5d3dd}
+.direct{margin-top:36px;display:grid;gap:14px}
+.direct a{display:flex;align-items:center;gap:14px;text-decoration:none;font-size:18px;font-weight:500}
+.direct a:hover{color:#ff8a82}
+.direct svg{width:42px;height:42px;padding:10px;border-radius:50%;background:rgba(255,255,255,.1);color:#fff;flex:none}
+form.card{background:#fff;color:var(--navy);border-radius:6px;padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+form.card h3{grid-column:1/-1;font-size:20px}
+.f{display:grid;gap:6px;font-size:14px;font-weight:600}
+.f.full{grid-column:1/-1}
+.f input,.f select,.f textarea{font:16px "Readex Pro",sans-serif;color:var(--navy);background:#fff;border:1.5px solid #c2ced6;border-radius:4px;padding:12px 14px;width:100%}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--navy);outline:none;box-shadow:0 0 0 3px rgba(20,53,73,.15)}
+.f textarea{min-height:100px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:flex;align-items:center;gap:8px;border:1.5px solid #c2ced6;border-radius:4px;padding:10px 14px;font-weight:500;cursor:pointer;font-size:15px}
+.chips input{accent-color:#E92317;width:16px;height:16px}
+.chips label:has(input:checked){border-color:var(--red);background:#fdeceb}
+.err{color:#b3140a;font-size:14px;font-weight:500;margin:0}
+.formfoot{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.formfoot p{margin:0;font-size:13px;color:#5a7282;font-weight:400;flex:1 1 220px}
+.done{grid-column:1/-1;background:#eaf6ee;border:1px solid #9fd3b0;color:#14532d;border-radius:4px;padding:14px 16px;font-size:15px}
+@media(max-width:900px){.quote .wrap{grid-template-columns:1fr}}
+@media(max-width:520px){form.card{grid-template-columns:1fr}}
+/* contact + footer */
+.contact .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:44px;border-top:3px solid var(--ink)}
+.contact .cols>div{padding:26px 28px 0 0;padding-inline:0 28px}
+.contact .cols>div+div{border-inline-start:1px solid var(--line);padding-inline-start:28px}
+.contact h3{font-size:15px;color:var(--red);font-weight:600;margin-bottom:12px}
+.contact p{margin:0 0 8px;font-size:17px}
 .contact a{text-decoration:none}
 .contact a:hover{color:var(--red)}
-.ltr{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
-@media(max-width:820px){.contact .wrap{grid-template-columns:1fr;gap:24px}}
-footer{border-top:1px solid var(--line);padding-block:28px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));font-size:14px;color:var(--mute)}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
-.hook{transform-origin:50% 0}
-@media(prefers-reduced-motion:no-preference){.lift{animation:lift 1.6s cubic-bezier(.3,.7,.3,1) both .2s}@keyframes lift{from{transform:translateY(60px)}to{transform:none}}}
+.contact small{display:block;color:var(--mute);font-size:14px}
+@media(max-width:820px){.contact .cols{grid-template-columns:1fr}.contact .cols>div,.contact .cols>div+div{padding:22px 0 0;border-inline-start:0}}
+footer{background:var(--deep);color:#b9c9d4;font-size:14px;padding-block:48px 28px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+footer h4{color:#fff;font-size:15px;margin:0 0 12px;font-weight:600}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer a{text-decoration:none}
+footer a:hover{color:#fff}
+footer .brand{margin-bottom:14px;color:#fff}
+.legal{max-width:1240px;margin:36px auto 0;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:13px}
+@media(max-width:860px){footer .wrap{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){footer .wrap{grid-template-columns:1fr}}
+.wa{position:fixed;z-index:30;inset-inline-end:max(18px,env(safe-area-inset-right,0px));bottom:max(18px,env(safe-area-inset-bottom,0px));width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.wa svg{width:30px;height:30px}
+@media(prefers-reduced-motion:no-preference){.hero h1,.hero p,.hero .calls{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}.hero p{animation-delay:.08s}.hero .calls{animation-delay:.16s}@keyframes rise{from{opacity:0;transform:translateY(18px)}}.flow{stroke-dasharray:6 8;animation:flow 1.6s linear infinite}@keyframes flow{to{stroke-dashoffset:-28}}}
 </style>
 </head>
 <body>
 
-<header class="top">
+<div class="util pad">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="كندة للشحن — الرئيسية">
-      <img src="assets/logo-icon-mark.png" alt="">
-      <span><b>KINDA</b><small>كندة للشحن والتخليص</small></span>
+    <a href="tel:+9647807271111"><span class="ltr">+964 780 727 1111</span></a>
+    <a href="mailto:info@kinda-log.com">info@kinda-log.com</a>
+    <span data-t="util.loc">البصرة، العراق</span>
+    <button class="lang" id="lang" type="button" aria-label="Switch to English">English</button>
+  </div>
+</div>
+
+<header class="top pad">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <img src="assets/logo-mark-white.png" alt="">
+      <span><b>KINDA</b><small data-t="brand.sub">كندة للشحن والتخليص</small></span>
     </a>
-    <nav class="nav" aria-label="الأقسام">
-      <a href="#services">خدماتنا</a>
-      <a href="#route">مراحل التخليص</a>
-      <a href="#why">لماذا كندة</a>
-      <a href="#contact">تواصل معنا</a>
+    <nav class="nav" id="nav">
+      <a href="#services" data-t="nav.services">الخدمات</a>
+      <a href="#routes" data-t="nav.routes">المسارات</a>
+      <a href="#process" data-t="nav.process">مراحل التخليص</a>
+      <a href="#docs" data-t="nav.docs">المستندات</a>
+      <a href="#faq" data-t="nav.faq">الأسئلة الشائعة</a>
+      <a href="#contact" data-t="nav.contact">تواصل معنا</a>
     </nav>
-    <a class="btn btn-red" href="#quote">اطلب عرض سعر</a>
+    <a class="btn btn-red" href="#quote" data-t="cta.quote">اطلب عرض سعر</a>
+    <button class="menu" id="menu" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="nav"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
 </header>
 
 <main id="top">
-<section class="band hero">
+<section class="hero pad">
   <div class="wrap">
-    <div class="hero-text">
-      <h1>شحنتك من الميناء إلى بابك، والتخليص علينا</h1>
-      <p>كندة للشحن والتخليص والنقل العام. نستلم بضاعتك في ميناء أم قصر، ننهي معاملاتها الجمركية، ونوصلها بشاحناتنا إلى أي محافظة في العراق.</p>
-      <div class="calls">
-        <a class="btn btn-red" href="#quote">اطلب عرض سعر</a>
-        <a class="btn btn-line" href="tel:+9647807271111"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span class="ltr">+964 780 727 1111</span></a>
-      </div>
-      <div class="where"><span><b>البصرة</b> المقر الرئيسي</span><span><b>أم قصر</b> مكتب الميناء</span><span><b>كل العراق</b> نقل بري</span></div>
+    <h1 data-t="hero.h">من موانئ العالم إلى مخزنك في العراق</h1>
+    <p data-t="hero.p">نشحن بضاعتك بحراً وجواً وبراً، ونخلّصها جمركياً في ميناء أم قصر، ونوصلها بشاحناتنا إلى أي محافظة. جهة واحدة تتابع شحنتك من بلد المنشأ حتى الباب.</p>
+    <div class="calls">
+      <a class="btn btn-red" href="#quote" data-t="cta.quote">اطلب عرض سعر</a>
+      <a class="btn btn-ghost" href="https://wa.me/9647807271111" data-t="cta.wa">راسلنا على واتساب</a>
     </div>
-    <div class="scene" aria-hidden="true">
-      <svg viewBox="0 0 640 540" preserveAspectRatio="xMaxYMax slice">
-        <defs>
-          <pattern id="rib" width="12" height="10" patternUnits="userSpaceOnUse"><rect width="12" height="10" fill="#f4f6f7"/><rect x="9" width="3" height="10" fill="#d6dde1"/></pattern>
-          <pattern id="ribN" width="12" height="10" patternUnits="userSpaceOnUse"><rect width="12" height="10" fill="#22506b"/><rect x="9" width="3" height="10" fill="#1a4058"/></pattern>
-          <pattern id="ribR" width="12" height="10" patternUnits="userSpaceOnUse"><rect width="12" height="10" fill="#E92317"/><rect x="9" width="3" height="10" fill="#bb1a10"/></pattern>
-          <pattern id="ribS" width="12" height="10" patternUnits="userSpaceOnUse"><rect width="12" height="10" fill="#8fa2ae"/><rect x="9" width="3" height="10" fill="#7a8f9c"/></pattern>
-          <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a6385"/><stop offset="1" stop-color="#1b4a66"/></linearGradient>
-        </defs>
-        <!-- distant ship -->
-        <g opacity=".55">
-          <path d="M40 392h300l-24 34H62z" fill="#0d2738"/>
-          <rect x="70" y="360" width="34" height="32" fill="#3d6c88"/><rect x="108" y="366" width="34" height="26" fill="#a33b33"/><rect x="146" y="360" width="34" height="32" fill="#7b93a2"/><rect x="184" y="370" width="34" height="22" fill="#3d6c88"/>
-          <rect x="268" y="344" width="40" height="48" fill="#e7ecef"/><rect x="276" y="352" width="24" height="6" fill="#0d2738"/>
-        </g>
-        <rect x="0" y="420" width="640" height="40" fill="url(#sea)"/>
-        <!-- quay -->
-        <rect x="0" y="458" width="640" height="82" fill="#0d2738"/>
-        <rect x="0" y="458" width="640" height="6" fill="#E92317"/>
-        <!-- crane -->
-        <g fill="#f4f6f7">
-          <rect x="520" y="70" width="18" height="388"/><rect x="600" y="70" width="18" height="388"/>
-          <rect x="250" y="56" width="390" height="22"/>
-          <path d="M520 78l98 120h-14l-84-104zM618 78l-98 120h14l84-104z"/>
-          <rect x="520" y="196" width="98" height="12"/>
-          <path d="M600 56l20-34h12l-12 34z"/>
-        </g>
-        <rect x="560" y="78" width="26" height="30" fill="#E92317"/>
-        <g class="lift">
-          <rect x="398" y="78" width="40" height="14" fill="#d6dde1"/>
-          <path d="M418 92v52M418 144l-112 54M418 144l112 54" stroke="#e7ecef" stroke-width="2.5" fill="none"/>
-          <rect x="408" y="138" width="20" height="14" rx="2" fill="#f2c230"/>
-          <!-- lifted KINDA container -->
-          <rect x="300" y="198" width="236" height="104" fill="url(#rib)"/>
-          <rect x="300" y="198" width="236" height="8" fill="#e4e9ec"/><rect x="300" y="294" width="236" height="8" fill="#bfc9cf"/>
-          <rect x="300" y="198" width="6" height="104" fill="#bfc9cf"/><rect x="530" y="198" width="6" height="104" fill="#bfc9cf"/>
-          <path d="M326 286c34-6 58-40 72-70l14 4c-16 32-42 66-80 72z" fill="#E92317"/>
-          <circle cx="346" cy="232" r="13" fill="#143549"/><path d="M336 224l16-4-6 8 8 4z" fill="#f4f6f7"/>
-          <path d="M335 214l3-10 5 6 3-8 3 8 5-6 3 10z" fill="#E92317"/>
-          <text direction="ltr" x="372" y="262" text-anchor="start" font-family="Readex Pro,sans-serif" font-weight="700" font-size="46" fill="#143549" letter-spacing="1">KINDA</text>
-          <text direction="ltr" x="420" y="286" text-anchor="start" font-family="Readex Pro,sans-serif" font-size="16" fill="#E92317">Logistics</text>
-        </g>
-        <!-- stack -->
-        <rect x="180" y="378" width="200" height="80" fill="url(#ribN)"/>
-        <rect x="384" y="378" width="200" height="80" fill="url(#ribS)"/>
-        <rect x="282" y="296" width="200" height="80" fill="url(#ribR)" opacity="0"/>
-        <rect x="-20" y="378" width="196" height="80" fill="url(#ribR)"/>
-        <rect x="60" y="296" width="200" height="80" fill="url(#ribS)"/>
-        <g fill="none" stroke="#0d2738" stroke-width="3"><rect x="180" y="378" width="200" height="80"/><rect x="384" y="378" width="200" height="80"/><rect x="-20" y="378" width="196" height="80"/><rect x="60" y="296" width="200" height="80"/></g>
-        <!-- truck -->
-        <g>
-          <rect x="400" y="486" width="170" height="10" fill="#22506b"/>
-          <path d="M576 466h34l22 22v14h-56z" fill="#E92317"/><rect x="588" y="472" width="18" height="12" fill="#cfe3ef"/>
-          <g fill="#081a26"><circle cx="430" cy="506" r="12"/><circle cx="460" cy="506" r="12"/><circle cx="604" cy="506" r="12"/></g>
-          <g fill="#8fa2ae"><circle cx="430" cy="506" r="4"/><circle cx="460" cy="506" r="4"/><circle cx="604" cy="506" r="4"/></g>
-        </g>
-      </svg>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="services">
-  <div class="wrap">
-    <h2>ثلاث خدمات تحت سقف واحد</h2>
-    <p class="lead">بدل ما تتعامل مع شاحن ومخلّص وناقل كل واحد على حدة، كندة تتابع شحنتك من بلد المنشأ لحد ما توصل مخزنك.</p>
-    <div class="svc">
-      <article>
-        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 32h36l-5 9H11z"/><path d="M12 32V20h10v12M22 24h10v8M24 14v-6M18 8h12"/></svg>
-        <h3>الشحن الدولي والداخلي</h3>
-        <p>شحن بحري وجوي وبري إلى العراق، مع حجز الحاويات ومتابعة الرحلة حتى الوصول.</p>
-        <ul><li>حاويات كاملة (FCL) وشحن جزئي (LCL)</li><li>شحن جوي للبضائع المستعجلة</li><li>متابعة الشحنة وإبلاغك بكل تحديث</li></ul>
-      </article>
-      <article>
-        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="10" y="6" width="28" height="36" rx="2"/><path d="M16 16h16M16 23h16M16 30h8"/><circle cx="33" cy="35" r="7" fill="var(--bg)"/><path d="M30 35l2 2 4-4"/></svg>
-        <h3>التخليص الجمركي</h3>
-        <p>نجهّز المستندات ونتابع المعاملة في منفذ أم قصر حتى الإفراج عن البضاعة.</p>
-        <ul><li>تدقيق الفاتورة وشهادة المنشأ وقائمة التعبئة</li><li>التصريح الجمركي ودفع الرسوم</li><li>متابعة الكشف والفحص حتى الإفراج</li></ul>
-      </article>
-      <article>
-        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 12h26v22H4zM30 20h8l6 7v7H30"/><circle cx="12" cy="36" r="4" fill="var(--bg)"/><circle cx="36" cy="36" r="4" fill="var(--bg)"/></svg>
-        <h3>النقل العام</h3>
-        <p>نقل الحاويات والبضائع من الميناء إلى البصرة وبغداد وباقي المحافظات.</p>
-        <ul><li>شاحنات لحاويات 20 قدم و40 قدم</li><li>نقل بضائع عامة ومعدات</li><li>تسليم إلى المخزن أو الموقع مباشرة</li></ul>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="band route" id="route">
-  <div class="wrap">
-    <h2>كيف تمر شحنتك من الميناء إلى مخزنك</h2>
-    <p class="lead">خمس مراحل نتولاها عنك، وتعرف في كل مرحلة وين وصلت بضاعتك.</p>
-    <ol class="track">
-      <li><span class="dot">1</span><h3>وصول الشحنة</h3><p>تفريغ الحاوية في ميناء أم قصر واستلام إذن التسليم.</p></li>
-      <li><span class="dot">2</span><h3>تجهيز المستندات</h3><p>نراجع الفاتورة وشهادة المنشأ وبوليصة الشحن قبل التقديم.</p></li>
-      <li><span class="dot">3</span><h3>التصريح والكشف</h3><p>تقديم التصريح الجمركي ومتابعة الكشف على البضاعة.</p></li>
-      <li><span class="dot">4</span><h3>الإفراج</h3><p>دفع الرسوم واستلام الحاوية من الساحة.</p></li>
-      <li><span class="dot">5</span><h3>التوصيل</h3><p>شاحناتنا توصل البضاعة إلى عنوانك في أي محافظة.</p></li>
-    </ol>
-  </div>
-</section>
-
-<section class="band why" id="why">
-  <div class="wrap">
-    <div>
-      <h2>مكتبنا مقابل الميناء، مو بعيد عنه</h2>
-      <p class="lead">وجودنا في أم قصر يعني أن معاملتك تُتابع يومياً على أرض الميناء، وأي ملاحظة على شحنتك تُحل في نفس اليوم بدل ما تنتظر.</p>
-    </div>
-    <div class="facts">
-      <div><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M16 29s10-9 10-16a10 10 0 0 0-20 0c0 7 10 16 10 16z"/><circle cx="16" cy="13" r="3.5"/></svg><span><h3>مكتب في أم قصر</h3><p>قريبون من الساحات والمنافذ، نتابع المعاملة حضورياً.</p></span></div>
-      <div><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 9h22v16H5zM5 9l11 9 11-9"/></svg><span><h3>جهة واحدة تتابع كل شيء</h3><p>شحن وتخليص ونقل بعقد واحد ورقم تواصل واحد.</p></span></div>
-      <div><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 16h20M16 6v20"/><circle cx="16" cy="16" r="12"/></svg><span><h3>سعر واضح قبل البدء</h3><p>نرسل لك عرض سعر مفصّل يشمل الرسوم والنقل قبل أي خطوة.</p></span></div>
-      <div><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 6h20v15H14l-6 5v-5H6z"/></svg><span><h3>تواصل مباشر على واتساب</h3><p>صور المستندات وتحديثات الشحنة تصلك أول بأول.</p></span></div>
-    </div>
-  </div>
-</section>
-
-<section class="band quote" id="quote">
-  <div class="wrap">
-    <div>
-      <h2>اطلب عرض سعر لشحنتك</h2>
-      <p class="lead">املأ التفاصيل وراح تنفتح رسالة واتساب جاهزة لفريق كندة. نرد عليك بعرض السعر خلال يوم عمل.</p>
-      <p class="lead">تفضّل الاتصال؟<br><a class="ltr" href="tel:+9647807271111">+964 780 727 1111</a><br><a class="ltr" href="tel:+9647709031111">+964 770 903 1111</a></p>
-    </div>
-    <form class="form" id="qform">
-      <fieldset class="full" style="border:0;padding:0;margin:0">
-        <legend style="font-size:14px;font-weight:600;margin-bottom:6px">الخدمة المطلوبة</legend>
-        <div class="seg">
-          <label><input type="checkbox" name="svc" value="شحن" checked> شحن</label>
-          <label><input type="checkbox" name="svc" value="تخليص جمركي" checked> تخليص جمركي</label>
-          <label><input type="checkbox" name="svc" value="نقل داخلي"> نقل داخلي</label>
-        </div>
-      </fieldset>
-      <label>الاسم<input id="q-name" required autocomplete="name"></label>
-      <label>رقم الهاتف<input id="q-phone" type="tel" dir="ltr" required autocomplete="tel" placeholder="07xx xxx xxxx"></label>
-      <label>بلد الشحن<input id="q-from" placeholder="مثلاً: الصين، تركيا، الإمارات"></label>
-      <label>نوع الشحنة<select id="q-type"><option>حاوية 20 قدم</option><option>حاوية 40 قدم</option><option>شحن جزئي LCL</option><option>شحن جوي</option><option>غير محدد</option></select></label>
-      <label class="full">وصف البضاعة<textarea id="q-goods" placeholder="نوع البضاعة، الكمية أو الوزن، وأي ملاحظات"></textarea></label>
-      <div class="full" style="display:flex;flex-wrap:wrap;align-items:center;gap:14px">
-        <button class="btn btn-red" type="submit"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.7-.2 1.4z"/></svg>أرسل الطلب على واتساب</button>
-        <p class="note" id="q-msg" role="status">الطلب يُرسل من حسابك على واتساب إلى الرقم ‎+964 780 727 1111.</p>
-      </div>
+    <form class="qbar" id="qbar">
+      <label><span data-t="q.from">بلد الشحن</span>
+        <select id="b-from"><option data-t="c.cn">الصين</option><option data-t="c.tr">تركيا</option><option data-t="c.ae">الإمارات</option><option data-t="c.in">الهند</option><option data-t="c.eu">أوروبا</option><option data-t="c.other">بلد آخر</option></select></label>
+      <label><span data-t="q.type">نوع الشحنة</span>
+        <select id="b-type"><option data-t="t.20">حاوية 20 قدم</option><option data-t="t.40">حاوية 40 قدم</option><option data-t="t.lcl">شحن جزئي LCL</option><option data-t="t.air">شحن جوي</option></select></label>
+      <label><span data-t="q.svc">الخدمة</span>
+        <select id="b-svc"><option data-t="s.all">شحن وتخليص وتوصيل</option><option data-t="s.cc">تخليص جمركي فقط</option><option data-t="s.tr">نقل داخلي فقط</option></select></label>
+      <button class="btn btn-red" type="submit" data-t="q.go">احسب لي السعر</button>
     </form>
   </div>
 </section>
 
-<section class="band contact" id="contact">
-  <div class="wrap" style="display:block;margin-top:0">
-    <h2>تواصل معنا</h2>
-  </div>
+<section class="facts pad" aria-label="باختصار">
   <div class="wrap">
-    <div><h3>الهاتف وواتساب</h3><p><a class="ltr" href="tel:+9647807271111">+964 780 727 1111</a></p><p><a class="ltr" href="tel:+9647709031111">+964 770 903 1111</a></p></div>
-    <div><h3>البريد الإلكتروني</h3><p><a href="mailto:info@kinda-log.com">info@kinda-log.com</a></p></div>
-    <div><h3>العناوين</h3><p>البصرة، مناوي باشا، مقابل شركة سومو</p><p>البصرة، صفوان، أم قصر، مقابل مصرف الرافدين</p></div>
+    <div><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M16 29s10-9 10-16a10 10 0 0 0-20 0c0 7 10 16 10 16z"/><circle cx="16" cy="13" r="3.5"/></svg><p style="margin:0"><b data-t="f1.b">مكتب في أم قصر</b><span data-t="f1.s">مقابل الميناء، نتابع معاملتك حضورياً</span></p></div>
+    <div><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 21h26l-4 6H7zM8 21v-8h8v8M16 15h8v6M18 9V4"/></svg><p style="margin:0"><b data-t="f2.b">بحري وجوي وبري</b><span data-t="f2.s">حاويات كاملة وشحن جزئي وجوي</span></p></div>
+    <div><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="7" y="4" width="18" height="24" rx="2"/><path d="M11 11h10M11 16h10M11 21h5"/></svg><p style="margin:0"><b data-t="f3.b">تخليص جمركي</b><span data-t="f3.s">تدقيق المستندات حتى الإفراج</span></p></div>
+    <div><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 8h18v15H2zM20 13h6l4 5v5H20"/><circle cx="8" cy="25" r="3"/><circle cx="24" cy="25" r="3"/></svg><p style="margin:0"><b data-t="f4.b">توصيل لكل العراق</b><span data-t="f4.s">من الميناء إلى مخزنك مباشرة</span></p></div>
+  </div>
+</section>
+
+<section class="band pad" id="services">
+  <div class="wrap">
+    <div class="head">
+      <h2 data-t="sv.h">ثلاث خدمات، وعقد واحد، ورقم تواصل واحد</h2>
+      <p class="lead" data-t="sv.p">بدل ما تنسّق بين شركة شحن ومخلّص وناقل، كندة تتولى الرحلة كاملة وتبلغك بكل مرحلة.</p>
+    </div>
+    <div class="svc">
+      <article class="row">
+        <div class="ph"><img src="assets/sea.jpg" alt="سفينة حاويات في البحر" loading="lazy"><span class="tag" data-t="sv1.tag">الشحن الدولي</span></div>
+        <div>
+          <h3 data-t="sv1.h">شحن بحري وجوي إلى العراق</h3>
+          <p data-t="sv1.p">نحجز لك المساحة على الخط المناسب، ونتابع الحاوية من ميناء التحميل حتى وصولها أم قصر. للبضائع المستعجلة نوفّر الشحن الجوي.</p>
+          <ul class="ticks"><li data-t="sv1.a">حاويات كاملة FCL بحجم 20 و40 قدم</li><li data-t="sv1.b">شحن جزئي LCL للكميات الصغيرة</li><li data-t="sv1.c">شحن جوي للبضائع العاجلة</li><li data-t="sv1.d">تحديثات عن موقع الشحنة حتى الوصول</li></ul>
+          <a class="more" href="#quote" data-t="sv1.cta">اطلب سعر شحن</a>
+        </div>
+      </article>
+      <article class="row">
+        <div class="ph"><img src="assets/customs.jpg" alt="مستندات الشحن والتخليص" loading="lazy"><span class="tag" data-t="sv2.tag">التخليص الجمركي</span></div>
+        <div>
+          <h3 data-t="sv2.h">تخليص جمركي في ميناء أم قصر</h3>
+          <p data-t="sv2.p">نراجع مستنداتك قبل وصول الحاوية حتى ما تتأخر عند الكشف، ونتابع المعاملة في المنفذ إلى أن تُفرج البضاعة.</p>
+          <ul class="ticks"><li data-t="sv2.a">تدقيق الفاتورة وقائمة التعبئة</li><li data-t="sv2.b">تقديم التصريح الجمركي</li><li data-t="sv2.c">متابعة الكشف والفحص</li><li data-t="sv2.d">دفع الرسوم واستلام إذن الإفراج</li></ul>
+          <a class="more" href="#docs" data-t="sv2.cta">شوف المستندات المطلوبة</a>
+        </div>
+      </article>
+      <article class="row">
+        <div class="ph"><img style="object-position:20% 50%" src="assets/land.jpg" alt="شاحنات نقل على طريق صحراوي" loading="lazy"><span class="tag" data-t="sv3.tag">النقل العام</span></div>
+        <div>
+          <h3 data-t="sv3.h">نقل بري من الميناء إلى أي محافظة</h3>
+          <p data-t="sv3.p">بعد الإفراج نحمّل الحاوية أو البضاعة على شاحناتنا ونوصلها إلى مخزنك أو موقع مشروعك.</p>
+          <ul class="ticks"><li data-t="sv3.a">نقل حاويات 20 و40 قدم</li><li data-t="sv3.b">بضائع عامة ومعدات</li><li data-t="sv3.c">البصرة وبغداد والمحافظات</li><li data-t="sv3.d">تسليم مباشر إلى الموقع</li></ul>
+          <a class="more" href="#quote" data-t="sv3.cta">اطلب سعر نقل</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band pad routes" id="routes">
+  <div class="wrap">
+    <div class="head">
+      <h2 data-t="rt.h">كل الطرق تمر من أم قصر</h2>
+      <p class="lead" data-t="rt.p">أبرز موانئ التحميل التي تصل منها البضائع إلى العراق، وكيف تكمل طريقها براً بعد التخليص.</p>
+    </div>
+    <div class="map" id="map" role="img" aria-label="خريطة مسارات الشحن إلى ميناء أم قصر ثم إلى مدن العراق"></div>
+    <div class="legend"><span><i style="background:#7fb2d4"></i><span data-t="lg.sea">شحن بحري إلى أم قصر</span></span><span><i style="background:#E92317"></i><span data-t="lg.land">نقل بري بعد التخليص</span></span></div>
+  </div>
+</section>
+
+<section class="band pad" id="process">
+  <div class="wrap">
+    <div class="head">
+      <h2 data-t="pr.h">من وصول الحاوية إلى باب مخزنك</h2>
+      <p class="lead" data-t="pr.p">خمس مراحل نتولاها عنك، وتوصلك رسالة عند انتهاء كل مرحلة.</p>
+    </div>
+    <ol class="steps">
+      <li><span class="n">1</span><h3 data-t="p1.h">وصول الشحنة</h3><p data-t="p1.p">تفريغ الحاوية في أم قصر واستلام إذن التسليم من الخط الملاحي.</p></li>
+      <li><span class="n">2</span><h3 data-t="p2.h">تدقيق المستندات</h3><p data-t="p2.p">نطابق الفاتورة وقائمة التعبئة والبوليصة قبل التقديم.</p></li>
+      <li><span class="n">3</span><h3 data-t="p3.h">التصريح والكشف</h3><p data-t="p3.p">تقديم التصريح الجمركي وحضور الكشف على البضاعة.</p></li>
+      <li><span class="n">4</span><h3 data-t="p4.h">الرسوم والإفراج</h3><p data-t="p4.p">دفع الرسوم الجمركية واستلام الحاوية من الساحة.</p></li>
+      <li><span class="n">5</span><h3 data-t="p5.h">التوصيل</h3><p data-t="p5.p">شاحناتنا توصل البضاعة إلى عنوانك في أي محافظة.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band pad docs" id="docs">
+  <div class="wrap">
+    <div class="docs-side">
+      <h2 data-t="dc.h">جهّز هذه المستندات قبل وصول الحاوية</h2>
+      <p class="lead" data-t="dc.p">أغلب تأخير التخليص سببه مستند ناقص أو بيانات لا تتطابق. أرسل لنا النسخ مبكراً ونراجعها قبل وصول الشحنة.</p>
+      <div class="ph"><img src="assets/yard.jpg" alt="ساحة حاويات في الميناء من الأعلى" loading="lazy"></div>
+    </div>
+    <div class="bol">
+      <header><span style="color:#fff;font-size:16px;font-weight:600" data-t="dc.list">قائمة مستندات التخليص</span><span data-t="dc.note">تختلف حسب نوع البضاعة</span></header>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4"/></svg><span><b data-t="d1.b">الفاتورة التجارية</b><small data-t="d1.s">بقيمة البضاعة ووصفها وبلد المنشأ</small></span><em class="req" data-t="req">أساسي</em></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4"/></svg><span><b data-t="d2.b">قائمة التعبئة</b><small data-t="d2.s">عدد الطرود والأوزان والأحجام</small></span><em class="req" data-t="req">أساسي</em></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4"/></svg><span><b data-t="d3.b">بوليصة الشحن</b><small data-t="d3.s">البحرية B/L أو الجوية AWB</small></span><em class="req" data-t="req">أساسي</em></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4"/></svg><span><b data-t="d4.b">شهادة المنشأ</b><small data-t="d4.s">صادرة من غرفة التجارة في بلد التصدير</small></span><em class="req" data-t="req">أساسي</em></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4"/></svg><span><b data-t="d5.b">شهادة المطابقة</b><small data-t="d5.s">للبضائع الخاضعة لبرنامج فحص المطابقة</small></span><em data-t="opt">حسب البضاعة</em></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4"/></svg><span><b data-t="d6.b">إجازة الاستيراد</b><small data-t="d6.s">لبعض أنواع البضائع المقيدة</small></span><em data-t="opt">حسب البضاعة</em></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band pad why" id="why">
+  <div class="wrap">
+    <h2 data-t="wy.h">لماذا يختار التجار كندة</h2>
+    <p class="lead" data-t="wy.p">نشتغل من البصرة وعلى أرض الميناء، فنعرف الإجراءات ونحل الملاحظات في نفس اليوم.</p>
+    <div class="grid4">
+      <article><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M16 29s10-9 10-16a10 10 0 0 0-20 0c0 7 10 16 10 16z"/><circle cx="16" cy="13" r="3.5"/></svg><h3 data-t="w1.h">حضور في الميناء</h3><p data-t="w1.p">مكتبنا في أم قصر، والمعاملة تُتابع يومياً على أرض المنفذ.</p></article>
+      <article><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="16" cy="16" r="12"/><path d="M16 9v7l5 3"/></svg><h3 data-t="w2.h">تدقيق مبكر</h3><p data-t="w2.p">نراجع المستندات قبل وصول الحاوية حتى نتجنب غرامات الأرضيات.</p></article>
+      <article><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="5" y="7" width="22" height="18" rx="2"/><path d="M5 13h22M10 19h6"/></svg><h3 data-t="w3.h">سعر مفصّل مسبقاً</h3><p data-t="w3.p">عرض سعر يوضح الشحن والتخليص والنقل بنوداً منفصلة.</p></article>
+      <article><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 6h20v15H14l-6 5v-5H6z"/></svg><h3 data-t="w4.h">تواصل مباشر</h3><p data-t="w4.p">رقم واحد على واتساب يرد عليك ويرسل لك الصور والمستندات.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band pad faq" id="faq">
+  <div class="wrap">
+    <div>
+      <h2 data-t="fq.h">أسئلة يسألها عملاؤنا قبل الشحن</h2>
+      <p class="lead" data-t="fq.p">ما لقيت جوابك؟ اتصل بنا أو راسلنا على واتساب.</p>
+      <p style="margin-top:24px"><a class="btn btn-out" href="https://wa.me/9647807271111" data-t="cta.ask">اسألنا على واتساب</a></p>
+    </div>
+    <div>
+      <details open><summary data-t="q1">كم يستغرق التخليص الجمركي في أم قصر؟</summary><p data-t="a1">يعتمد على نوع البضاعة واكتمال المستندات ونتيجة الكشف. عندما تكون المستندات مدققة مسبقاً تكون المعاملة أسرع بكثير، ونعطيك تقديراً واضحاً لشحنتك عند طلب عرض السعر.</p></details>
+      <details><summary data-t="q2">هل تتعاملون مع شحنة جزئية وليس حاوية كاملة؟</summary><p data-t="a2">نعم. للكميات الصغيرة نرتب شحناً جزئياً LCL تُجمع فيه بضاعتك مع بضائع أخرى في نفس الحاوية، فتدفع فقط على المساحة التي تشغلها.</p></details>
+      <details><summary data-t="q3">هل يمكن أن تخلّصوا شحنة شحنتُها مع شركة أخرى؟</summary><p data-t="a3">نعم، نقدم التخليص الجمركي والنقل الداخلي كخدمة مستقلة. أرسل لنا البوليصة والمستندات ونبدأ المتابعة.</p></details>
+      <details><summary data-t="q4">ما المستندات التي أحتاجها؟</summary><p data-t="a4">في الغالب: الفاتورة التجارية، قائمة التعبئة، بوليصة الشحن، وشهادة المنشأ. بعض البضائع تحتاج شهادة مطابقة أو إجازة استيراد. نراجع قائمتك ونخبرك بالناقص قبل الشحن.</p></details>
+      <details><summary data-t="q5">كيف أعرف أين وصلت شحنتي؟</summary><p data-t="a5">نرسل لك تحديثاً على واتساب عند كل مرحلة: الإبحار، الوصول، تقديم التصريح، الإفراج، والتحميل للتوصيل.</p></details>
+      <details><summary data-t="q6">إلى أي المحافظات توصلون؟</summary><p data-t="a6">نوصل من ميناء أم قصر إلى البصرة وبغداد وباقي المحافظات. اذكر عنوان التسليم في طلب عرض السعر ونحسب تكلفة النقل.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band pad quote" id="quote">
+  <div class="wrap">
+    <div>
+      <h2 data-t="qt.h">احصل على عرض سعر لشحنتك</h2>
+      <p class="lead" data-t="qt.p">اكتب تفاصيل الشحنة، وراح نرسل لك عرض سعر مفصّل يشمل الشحن والتخليص والنقل.</p>
+      <div class="direct">
+        <a href="tel:+9647807271111"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span class="ltr">+964 780 727 1111</span></a>
+        <a href="tel:+9647709031111"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span class="ltr">+964 770 903 1111</span></a>
+        <a href="mailto:info@kinda-log.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18v12H3zM3 6l9 7 9-7"/></svg><span>info@kinda-log.com</span></a>
+      </div>
+    </div>
+    <form class="card" id="qform" novalidate>
+      <h3 data-t="fm.h">تفاصيل الشحنة</h3>
+      <div class="f full"><span data-t="q.svc">الخدمة</span>
+        <div class="chips">
+          <label><input type="checkbox" name="svc" value="ship" checked><span data-t="ch.ship">شحن دولي</span></label>
+          <label><input type="checkbox" name="svc" value="cc" checked><span data-t="ch.cc">تخليص جمركي</span></label>
+          <label><input type="checkbox" name="svc" value="tr" checked><span data-t="ch.tr">نقل داخلي</span></label>
+        </div></div>
+      <label class="f"><span data-t="fm.name">الاسم أو اسم الشركة</span><input id="q-name" autocomplete="organization"></label>
+      <label class="f"><span data-t="fm.phone">رقم الهاتف أو واتساب</span><input id="q-phone" type="tel" dir="ltr" autocomplete="tel" placeholder="+964 7xx xxx xxxx"></label>
+      <label class="f"><span data-t="q.from">بلد الشحن</span><select id="q-from"><option data-t="c.cn">الصين</option><option data-t="c.tr">تركيا</option><option data-t="c.ae">الإمارات</option><option data-t="c.in">الهند</option><option data-t="c.eu">أوروبا</option><option data-t="c.other">بلد آخر</option></select></label>
+      <label class="f"><span data-t="q.type">نوع الشحنة</span><select id="q-type"><option data-t="t.20">حاوية 20 قدم</option><option data-t="t.40">حاوية 40 قدم</option><option data-t="t.lcl">شحن جزئي LCL</option><option data-t="t.air">شحن جوي</option></select></label>
+      <label class="f"><span data-t="fm.to">مدينة التسليم</span><input id="q-to" data-tp="fm.to.ph" placeholder="مثلاً: بغداد"></label>
+      <label class="f"><span data-t="fm.date">موعد الشحن المتوقع</span><select id="q-when"><option data-t="w.now">جاهزة الآن</option><option data-t="w.month">خلال شهر</option><option data-t="w.later">أكثر من شهر</option></select></label>
+      <label class="f full"><span data-t="fm.goods">وصف البضاعة</span><textarea id="q-goods" data-tp="fm.goods.ph" placeholder="نوع البضاعة، الكمية أو الوزن، وأي ملاحظات"></textarea></label>
+      <p class="err full" id="q-err" role="alert" hidden></p>
+      <div class="formfoot">
+        <button class="btn btn-red" type="submit"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><span data-t="fm.send">أرسل الطلب على واتساب</span></button>
+        <p data-t="fm.note">يفتح واتساب برسالة جاهزة تحتوي تفاصيل شحنتك، وأنت تضغط إرسال.</p>
+      </div>
+      <div class="done" id="q-done" hidden></div>
+    </form>
+  </div>
+</section>
+
+<section class="band pad contact" id="contact">
+  <div class="wrap">
+    <h2 data-t="ct.h">زورنا أو اتصل بنا</h2>
+    <div class="cols">
+      <div><h3 data-t="ct.ph">الهاتف وواتساب</h3><p><a class="ltr" href="tel:+9647807271111">+964 780 727 1111</a></p><p><a class="ltr" href="tel:+9647709031111">+964 770 903 1111</a></p></div>
+      <div><h3 data-t="ct.o1">مكتب البصرة</h3><p data-t="ct.a1">البصرة، مناوي باشا، مقابل شركة سومو</p><small><a href="mailto:info@kinda-log.com">info@kinda-log.com</a></small></div>
+      <div><h3 data-t="ct.o2">مكتب أم قصر</h3><p data-t="ct.a2">البصرة، صفوان، أم قصر، مقابل مصرف الرافدين</p><small data-t="ct.near">قرب ميناء أم قصر</small></div>
+    </div>
   </div>
 </section>
 </main>
 
-<footer>
-  <div class="wrap"><span>© <span id="yr">2026</span> كندة للشحن والتخليص والنقل العام. البصرة، العراق.</span><span class="ltr">KINDA Logistics · kinda-log.com</span></div>
+<footer class="pad">
+  <div class="wrap">
+    <div><a class="brand" href="#top"><img src="assets/logo-mark-white.png" alt=""><span><b>KINDA</b><small data-t="brand.sub">كندة للشحن والتخليص</small></span></a><p style="margin:0;max-width:34ch" data-t="ft.about">شحن دولي، تخليص جمركي في ميناء أم قصر، ونقل بري إلى كل محافظات العراق.</p></div>
+    <div><h4 data-t="nav.services">الخدمات</h4><ul><li><a href="#services" data-t="sv1.tag">الشحن الدولي</a></li><li><a href="#services" data-t="sv2.tag">التخليص الجمركي</a></li><li><a href="#services" data-t="sv3.tag">النقل العام</a></li></ul></div>
+    <div><h4 data-t="ft.help">معلومات</h4><ul><li><a href="#process" data-t="nav.process">مراحل التخليص</a></li><li><a href="#docs" data-t="nav.docs">المستندات</a></li><li><a href="#faq" data-t="nav.faq">الأسئلة الشائعة</a></li></ul></div>
+    <div><h4 data-t="nav.contact">تواصل معنا</h4><ul><li><a class="ltr" href="tel:+9647807271111">+964 780 727 1111</a></li><li><a class="ltr" href="tel:+9647709031111">+964 770 903 1111</a></li><li><a href="mailto:info@kinda-log.com">info@kinda-log.com</a></li></ul></div>
+  </div>
+  <div class="legal"><span>© <span id="yr">2026</span> <span data-t="ft.copy">كندة للشحن والتخليص والنقل العام</span></span><span class="ltr">KINDA Logistics, Basra, Iraq</span></div>
 </footer>
+
+<a class="wa" href="https://wa.me/9647807271111" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.7-.2 1.4z"/></svg></a>
 
 <script>
 {
-  const f=document.getElementById('qform'), msg=document.getElementById('q-msg');
-  document.getElementById('yr').textContent=new Date().getFullYear();
-  f.addEventListener('submit',e=>{
-    e.preventDefault();
-    const v=id=>document.getElementById(id).value.trim();
-    if(!v('q-name')||!v('q-phone')){msg.textContent='اكتب الاسم ورقم الهاتف حتى نقدر نرد عليك.';msg.style.color='#c81c11';return}
-    const svc=[...f.querySelectorAll('input[name=svc]:checked')].map(i=>i.value).join('، ')||'غير محدد';
-    const text=['طلب عرض سعر من موقع كندة','الاسم: '+v('q-name'),'الهاتف: '+v('q-phone'),'الخدمة: '+svc,'بلد الشحن: '+(v('q-from')||'غير محدد'),'نوع الشحنة: '+v('q-type'),'البضاعة: '+(v('q-goods')||'—')].join('\n');
-    const url='https://wa.me/9647807271111?text='+encodeURIComponent(text);
-    msg.style.color='';
-    msg.innerHTML='';
-    const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';a.textContent='افتح واتساب لإرسال الطلب';a.style.fontWeight='600';a.style.color='#E92317';
-    msg.append('الرسالة جاهزة. ',a);
-    location.href=url;
-  });
+const EN={"util.loc":"Basra, Iraq","brand.sub":"Logistics","nav.services":"Services","nav.routes":"Routes","nav.process":"Clearance steps","nav.docs":"Documents","nav.faq":"FAQ","nav.contact":"Contact","cta.quote":"Get a quote","cta.wa":"Chat on WhatsApp","cta.ask":"Ask us on WhatsApp",
+"hero.h":"From the world's ports to your warehouse in Iraq","hero.p":"We ship your cargo by sea, air and road, clear it through customs at Umm Qasr, and truck it to any governorate. One company follows your shipment from origin to door.",
+"q.from":"Shipping from","q.type":"Shipment type","q.svc":"Service","q.go":"Get my price","c.cn":"China","c.tr":"Turkey","c.ae":"UAE","c.in":"India","c.eu":"Europe","c.other":"Other country","t.20":"20 ft container","t.40":"40 ft container","t.lcl":"Part load (LCL)","t.air":"Air freight","s.all":"Shipping, clearance and delivery","s.cc":"Customs clearance only","s.tr":"Inland transport only",
+"f1.b":"Office at Umm Qasr","f1.s":"Facing the port, on site every day","f2.b":"Sea, air and road","f2.s":"FCL, LCL and air freight","f3.b":"Customs clearance","f3.s":"From document check to release","f4.b":"Delivery across Iraq","f4.s":"From the port straight to your site",
+"sv.h":"Three services, one contract, one number to call","sv.p":"Instead of coordinating a forwarder, a broker and a haulier, KINDA runs the whole journey and updates you at every stage.",
+"sv1.tag":"International shipping","sv1.h":"Sea and air freight to Iraq","sv1.p":"We book space on the right line and follow your container from the port of loading to Umm Qasr. For urgent cargo we arrange air freight.","sv1.a":"Full containers (FCL), 20 and 40 ft","sv1.b":"Part loads (LCL) for smaller volumes","sv1.c":"Air freight for urgent goods","sv1.d":"Updates on your shipment until arrival","sv1.cta":"Get a freight quote",
+"sv2.tag":"Customs clearance","sv2.h":"Customs clearance at Umm Qasr port","sv2.p":"We check your documents before the container arrives so inspection is not held up, then follow the file at the port until the goods are released.","sv2.a":"Invoice and packing list check","sv2.b":"Customs declaration filing","sv2.c":"Attending inspection","sv2.d":"Duty payment and release order","sv2.cta":"See the documents you need",
+"sv3.tag":"Inland transport","sv3.h":"Road transport from the port to any governorate","sv3.p":"Once released, we load the container or cargo onto our trucks and deliver it to your warehouse or project site.","sv3.a":"20 and 40 ft container haulage","sv3.b":"General cargo and equipment","sv3.c":"Basra, Baghdad and all governorates","sv3.d":"Direct delivery to site","sv3.cta":"Get a transport quote",
+"rt.h":"Every route runs through Umm Qasr","rt.p":"The main loading ports cargo comes from on its way to Iraq, and how it continues by road after clearance.","lg.sea":"Sea freight to Umm Qasr","lg.land":"Road transport after clearance",
+"pr.h":"From container arrival to your warehouse door","pr.p":"Five stages we handle for you, with a message when each one is done.","p1.h":"Arrival","p1.p":"The container is discharged at Umm Qasr and the delivery order collected from the shipping line.","p2.h":"Document check","p2.p":"We match the invoice, packing list and bill of lading before filing.","p3.h":"Declaration and inspection","p3.p":"We file the customs declaration and attend the cargo inspection.","p4.h":"Duties and release","p4.p":"Customs duties are paid and the container is collected from the yard.","p5.h":"Delivery","p5.p":"Our trucks deliver the cargo to your address in any governorate.",
+"dc.h":"Have these documents ready before the container arrives","dc.p":"Most clearance delays come from a missing document or figures that don't match. Send us copies early and we review them before the shipment lands.","dc.list":"Clearance document checklist","dc.note":"Varies by type of goods","req":"Required","opt":"Depends on goods","d1.b":"Commercial invoice","d1.s":"Value, description and country of origin","d2.b":"Packing list","d2.s":"Number of packages, weights and volumes","d3.b":"Bill of lading","d3.s":"Ocean B/L or air waybill (AWB)","d4.b":"Certificate of origin","d4.s":"Issued by the chamber of commerce in the export country","d5.b":"Certificate of conformity","d5.s":"For goods covered by the conformity inspection programme","d6.b":"Import licence","d6.s":"For certain restricted goods",
+"wy.h":"Why traders choose KINDA","wy.p":"We work from Basra and on the port floor, so we know the procedures and resolve queries the same day.","w1.h":"On site at the port","w1.p":"Our office is in Umm Qasr and your file is followed daily at the port.","w2.h":"Early document checks","w2.p":"We review paperwork before the container arrives to avoid storage charges.","w3.h":"Itemised price upfront","w3.p":"A quote that lists freight, clearance and transport as separate lines.","w4.h":"Direct contact","w4.p":"One WhatsApp number that answers and sends you photos and documents.",
+"fq.h":"What customers ask before shipping","fq.p":"Didn't find your answer? Call us or message us on WhatsApp.","q1":"How long does customs clearance take at Umm Qasr?","a1":"It depends on the type of goods, how complete the documents are and the inspection result. When documents are checked in advance the file moves much faster, and we give you a clear estimate for your shipment with the quote.","q2":"Do you handle part loads, not just full containers?","a2":"Yes. For smaller volumes we arrange LCL, where your goods share a container with other cargo and you pay only for the space you use.","q3":"Can you clear a shipment I sent with another company?","a3":"Yes. Customs clearance and inland transport are available as standalone services. Send us the bill of lading and documents and we start right away.","q4":"Which documents do I need?","a4":"Usually the commercial invoice, packing list, bill of lading and certificate of origin. Some goods also need a certificate of conformity or an import licence. We review your list and tell you what is missing before you ship.","q5":"How do I know where my shipment is?","a5":"We send you a WhatsApp update at each stage: sailing, arrival, declaration filed, release and loading for delivery.","q6":"Which governorates do you deliver to?","a6":"We deliver from Umm Qasr port to Basra, Baghdad and the other governorates. Add your delivery address to the quote request and we include the transport cost.",
+"qt.h":"Get a quote for your shipment","qt.p":"Tell us about the shipment and we will send an itemised quote covering freight, clearance and transport.","fm.h":"Shipment details","ch.ship":"International shipping","ch.cc":"Customs clearance","ch.tr":"Inland transport","fm.name":"Name or company","fm.phone":"Phone or WhatsApp","fm.to":"Delivery city","fm.to.ph":"e.g. Baghdad","fm.date":"Expected shipping date","w.now":"Ready now","w.month":"Within a month","w.later":"More than a month","fm.goods":"Description of goods","fm.goods.ph":"Type of goods, quantity or weight, and any notes","fm.send":"Send request on WhatsApp","fm.note":"WhatsApp opens with a message containing your shipment details; you press send.",
+"ct.h":"Visit or call us","ct.ph":"Phone and WhatsApp","ct.o1":"Basra office","ct.a1":"Manawi Pasha, opposite SOMO, Basra","ct.o2":"Umm Qasr office","ct.a2":"Umm Qasr, Safwan, opposite Rafidain Bank, Basra","ct.near":"Next to Umm Qasr port","ft.about":"International shipping, customs clearance at Umm Qasr port, and road transport to every governorate in Iraq.","ft.help":"Information","ft.copy":"KINDA Logistics"};
+const ROUTE={ar:{o:["شنغهاي","نينغبو","جبل علي","نهافا شيفا","مرسين"],c:["الصين","الصين","الإمارات","الهند","تركيا"],hub:"ميناء أم قصر",d:["البصرة","بغداد","كربلاء","أربيل"],k:"التخليص"},en:{o:["Shanghai","Ningbo","Jebel Ali","Nhava Sheva","Mersin"],c:["China","China","UAE","India","Turkey"],hub:"Umm Qasr port",d:["Basra","Baghdad","Karbala","Erbil"],k:"Clearance"}};
+let lang='ar';
+const nodes=[...document.querySelectorAll('[data-t]')], ph=[...document.querySelectorAll('[data-tp]')];
+const AR=new Map(nodes.map(n=>[n,n.textContent])), ARP=new Map(ph.map(n=>[n,n.placeholder]));
+const $=id=>document.getElementById(id);
+function setLang(l){lang=l;const en=l==='en';
+  document.documentElement.lang=l;document.documentElement.dir=en?'ltr':'rtl';
+  nodes.forEach(n=>{n.textContent=en?(EN[n.dataset.t]??AR.get(n)):AR.get(n)});
+  ph.forEach(n=>{n.placeholder=en?(EN[n.dataset.tp]??ARP.get(n)):ARP.get(n)});
+  $('lang').textContent=en?'العربية':'English';$('lang').setAttribute('aria-label',en?'التبديل إلى العربية':'Switch to English');
+  document.title=en?'KINDA Logistics':'كندة للشحن والتخليص';
+  try{localStorage.setItem('kinda-lang',l)}catch(e){}
+  draw();}
+$('lang').addEventListener('click',()=>setLang(lang==='ar'?'en':'ar'));
+$('menu').addEventListener('click',()=>{const o=$('nav').classList.toggle('open');$('menu').setAttribute('aria-expanded',o)});
+$('nav').addEventListener('click',e=>{if(e.target.tagName==='A'){$('nav').classList.remove('open');$('menu').setAttribute('aria-expanded','false')}});
+$('yr').textContent=new Date().getFullYear();
+
+/* route map */
+const map=$('map');
+function draw(){
+  const W=map.clientWidth,H=map.clientHeight,R=ROUTE[lang],rtl=lang==='ar',narrow=W<640;
+  const X=x=>rtl?W-x:x, anchor=a=>rtl?(a==='start'?'end':a==='end'?'start':a):a;
+  const m=narrow?14:24, oy=i=>H*.12+i*(H*.76)/(R.o.length-1);
+  const ox=m+ (narrow?6:10), hx=W*(narrow?.56:.52), hy=H*.5, dx=W-m-(narrow?8:14);
+  let s=`<svg viewBox="0 0 ${W} ${H}" direction="ltr" xmlns="http://www.w3.org/2000/svg">`;
+  for(let i=1;i<6;i++){s+=`<line x1="0" x2="${W}" y1="${H*i/6}" y2="${H*i/6}" stroke="rgba(255,255,255,.05)"/>`}
+  R.o.forEach((n,i)=>{const y=oy(i),c1=ox+(hx-ox)*.55;
+    s+=`<path class="flow" d="M${X(ox)} ${y} C${X(c1)} ${y} ${X(c1)} ${hy} ${X(hx-26)} ${hy}" fill="none" stroke="#7fb2d4" stroke-width="2.2" opacity=".85"/>`;
+    s+=`<circle cx="${X(ox)}" cy="${y}" r="6" fill="#0b2232" stroke="#7fb2d4" stroke-width="2.5"/>`;
+    s+=`<text x="${X(ox+14)}" y="${y-4}" text-anchor="${anchor('start')}" fill="#fff" font-size="${narrow?14:16}" font-weight="600">${n}</text>`;
+    s+=`<text x="${X(ox+14)}" y="${y+16}" text-anchor="${anchor('start')}" fill="#9fb3c2" font-size="13">${R.c[i]}</text>`;});
+  const dy=i=>H*.2+i*(H*.6)/(R.d.length-1);
+  R.d.forEach((n,i)=>{const y=dy(i),c1=hx+(dx-hx)*.45;
+    s+=`<path d="M${X(hx+26)} ${hy} C${X(c1)} ${hy} ${X(c1)} ${y} ${X(dx)} ${y}" fill="none" stroke="#E92317" stroke-width="3"/>`;
+    s+=`<circle cx="${X(dx)}" cy="${y}" r="6" fill="#E92317"/>`;
+    s+=`<text x="${X(dx-14)}" y="${y+5}" text-anchor="${anchor('end')}" fill="#fff" font-size="${narrow?14:16}" font-weight="600">${n}</text>`;});
+  s+=`<circle cx="${X(hx)}" cy="${hy}" r="${narrow?30:38}" fill="#E92317" opacity=".18"/><circle cx="${X(hx)}" cy="${hy}" r="${narrow?20:26}" fill="#fff"/>`;
+  s+=`<path transform="translate(${X(hx)-11} ${hy-10}) scale(.92)" d="M2 15h20l-3 5H5zM6 15V9h6v6M12 11h6v4M15 6V2" fill="none" stroke="#143549" stroke-width="2.2"/>`;
+  s+=`<text x="${X(hx)}" y="${hy+(narrow?50:62)}" text-anchor="middle" fill="#fff" font-size="${narrow?15:18}" font-weight="700" style="paint-order:stroke;stroke:#0b2232;stroke-width:6px">${R.hub}</text>`;
+  s+=`<text x="${X(hx)}" y="${hy+(narrow?70:84)}" text-anchor="middle" fill="#ff8a82" font-size="13" style="paint-order:stroke;stroke:#0b2232;stroke-width:6px">${R.k}</text>`;
+  map.innerHTML=s+'</svg>';}
+const ro=new ResizeObserver(draw);ro.observe(map);
+
+/* hero quote bar → full form */
+$('qbar').addEventListener('submit',e=>{e.preventDefault();
+  $('q-from').selectedIndex=$('b-from').selectedIndex;$('q-type').selectedIndex=$('b-type').selectedIndex;
+  const v=$('b-svc').selectedIndex, box=[...document.querySelectorAll('input[name=svc]')];
+  box.forEach((b,i)=>b.checked=v===0||(v===1&&i===1)||(v===2&&i===2));
+  $('quote').scrollIntoView({behavior:'smooth'});setTimeout(()=>$('q-name').focus({preventScroll:true}),500);});
+
+/* quote form → WhatsApp */
+$('qform').addEventListener('submit',e=>{e.preventDefault();
+  const v=id=>$(id).value.trim(), err=$('q-err'), en=lang==='en';
+  const svc=[...document.querySelectorAll('input[name=svc]:checked')].map(b=>b.nextElementSibling.textContent);
+  let m='';
+  if(!v('q-name'))m=en?'Enter your name or company so we know who to reply to.':'اكتب الاسم أو اسم الشركة حتى نعرف لمن نرد.';
+  else if(v('q-phone').replace(/\D/g,'').length<8)m=en?'Enter a phone or WhatsApp number we can reach you on.':'اكتب رقم هاتف أو واتساب صحيح حتى نتواصل معك.';
+  else if(!svc.length)m=en?'Choose at least one service.':'اختر خدمة واحدة على الأقل.';
+  err.hidden=!m;err.textContent=m;if(m)return;
+  const sel=id=>$(id).options[$(id).selectedIndex].textContent;
+  const L=en?['Quote request from kinda-log.com','Name','Phone','Services','From','Type','Deliver to','Timing','Goods']:['طلب عرض سعر من موقع كندة','الاسم','الهاتف','الخدمات','بلد الشحن','نوع الشحنة','التسليم في','موعد الشحن','البضاعة'];
+  const t=[L[0],L[1]+': '+v('q-name'),L[2]+': '+v('q-phone'),L[3]+': '+svc.join(en?', ':'، '),L[4]+': '+sel('q-from'),L[5]+': '+sel('q-type'),L[6]+': '+(v('q-to')||'-'),L[7]+': '+sel('q-when'),L[8]+': '+(v('q-goods')||'-')].join('\n');
+  const url='https://wa.me/9647807271111?text='+encodeURIComponent(t), d=$('q-done');
+  d.hidden=false;d.textContent='';
+  const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';a.style.fontWeight='600';a.style.color='#14532d';
+  a.textContent=en?'Open WhatsApp to send it':'افتح واتساب لإرسال الطلب';
+  d.append(en?'Your request is ready. ':'طلبك جاهز. ',a,en?' If WhatsApp is not installed, call +964 780 727 1111.':' إذا ما عندك واتساب اتصل على ‎+964 780 727 1111.');
+  window.location.href=url;});
+
+let saved=null;try{saved=localStorage.getItem('kinda-lang')}catch(e){}
+if(saved==='en')setLang('en');else draw();
 }
 </script>
 </body>
