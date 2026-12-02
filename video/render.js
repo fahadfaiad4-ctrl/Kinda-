@@ -9,15 +9,17 @@ const path = require('path');
   const stills = args.includes('--stills');
   const out = args.find(a => a.endsWith('.mp4')) || 'kinda-motion.mp4';
   const fps = Number(args.find(a => /^\d+$/.test(a)) || 30);
+  const html = args.find(a => a.endsWith('.html')) || 'composition.html';
 
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
-  await page.goto('file://' + path.resolve(__dirname, 'composition.html') + '?render');
+  await page.goto('file://' + path.resolve(__dirname, html) + '?render');
   await page.evaluate(() => document.fonts.ready);
   const duration = await page.evaluate(() => window.DURATION);
 
   if (stills) {
-    for (const t of [1.2, 2.6, 5.0, 10.6, 13.6, 18.0]) {
+    const times = (process.env.STILLS || '1.2,2.6,5,10.6,13.6,18').split(',').map(Number);
+    for (const t of times) {
       await page.evaluate(t => window.render(t), t);
       await page.screenshot({ path: `still-${t}.png` });
     }

@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>KINDA Reel</title>
+<style>
+@font-face{font-family:Cairo;font-weight:400;src:url(node_modules/@fontsource/cairo/files/cairo-arabic-400-normal.woff2) format("woff2");}
+@font-face{font-family:Cairo;font-weight:700;src:url(node_modules/@fontsource/cairo/files/cairo-arabic-700-normal.woff2) format("woff2");}
+@font-face{font-family:Cairo;font-weight:900;src:url(node_modules/@fontsource/cairo/files/cairo-arabic-900-normal.woff2) format("woff2");}
+@font-face{font-family:CairoL;font-weight:700;src:url(node_modules/@fontsource/cairo/files/cairo-latin-700-normal.woff2) format("woff2");}
+@font-face{font-family:CairoL;font-weight:900;src:url(node_modules/@fontsource/cairo/files/cairo-latin-900-normal.woff2) format("woff2");}
+:root{--navy:#143549;--red:#E92317}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+body{font-family:CairoL,Cairo,sans-serif;color:#fff}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000}
+.shot{position:absolute;inset:0;overflow:hidden}
+.shot .bg{position:absolute;inset:-60px;background-size:cover;background-position:center;will-change:transform}
+.shot .shade{position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(8,22,32,.55) 0%,rgba(8,22,32,0) 22%,rgba(8,22,32,0) 45%,rgba(10,28,40,.88) 78%,rgba(10,28,40,.96) 100%)}
+.vign{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 55%,rgba(0,0,0,.45) 100%)}
+.grain{position:absolute;inset:-100px;background:url(assets/noise.png);opacity:.06;mix-blend-mode:overlay;pointer-events:none}
+
+.chip{position:absolute;right:70px;top:1180px;display:flex;align-items:center;gap:18px;font-size:36px;font-weight:700;letter-spacing:0}
+.chip .num{font-family:CairoL;font-weight:900;background:var(--red);color:#fff;padding:2px 18px;border-radius:10px;direction:ltr}
+.chip .lbl{color:#e8eef2}
+.cap{position:absolute;right:70px;left:70px;top:1260px;font-size:84px;font-weight:900;line-height:1.3}
+.cap .w{display:inline-block;margin-left:.22em}
+.cap .r{color:var(--red)}
+.sub{position:absolute;right:70px;left:70px;top:1560px;font-size:42px;font-weight:700;color:#c9d6df;line-height:1.45}
+.pin{position:absolute;right:70px;top:170px;display:flex;align-items:center;gap:14px;background:rgba(10,28,40,.6);backdrop-filter:blur(8px);border:2px solid rgba(255,255,255,.18);padding:12px 26px;border-radius:40px;font-size:34px;font-weight:700}
+.pin svg{width:34px;height:34px}
+.fact{position:absolute;left:70px;top:160px;width:330px;padding:26px 28px;border-radius:28px;background:rgba(233,35,23,.92);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.fact .big{font-family:CairoL,Cairo;font-size:88px;font-weight:900;line-height:1;direction:rtl}
+.fact .s{font-size:30px;font-weight:700;line-height:1.35;margin-top:8px}
+
+#hud{position:absolute;inset:0;pointer-events:none}
+#prog{position:absolute;top:70px;right:70px;left:70px;height:8px;border-radius:4px;background:rgba(255,255,255,.22);overflow:hidden}
+#prog i{position:absolute;top:0;right:0;bottom:0;background:var(--red);border-radius:4px}
+#wm{position:absolute;left:70px;bottom:80px;display:flex;align-items:center;gap:16px;direction:ltr}
+#wm img{width:74px;height:74px;border-radius:18px;object-fit:cover;object-position:50% 40%;background:#fff}
+#wm span{font-family:CairoL;font-weight:900;font-size:34px;letter-spacing:2px}
+#wm b{color:var(--red);font-weight:700;font-size:26px;display:block;letter-spacing:1px;margin-top:-6px}
+
+#outro{position:absolute;inset:0;background:var(--navy)}
+#outro .logo{position:absolute;top:250px;left:50%;width:560px;margin-left:-280px;border-radius:36px;box-shadow:0 40px 90px rgba(0,0,0,.4)}
+#outro .ar{position:absolute;top:1050px;width:100%;text-align:center;font-size:54px;font-weight:900}
+#outro .line{position:absolute;top:1150px;left:50%;height:8px;background:var(--red);border-radius:4px;transform:translateX(-50%)}
+#outro .ct{position:absolute;top:1200px;width:100%;text-align:center;font-size:56px;font-weight:700;line-height:1.55;direction:ltr}
+#outro .ct .w{color:var(--red);font-weight:900}
+#outro .addr{position:absolute;top:1520px;width:100%;text-align:center;font-size:38px;font-weight:700;color:#b9c9d4}
+#outro .cta{position:absolute;top:1620px;left:50%;transform:translateX(-50%);background:var(--red);padding:18px 60px;border-radius:60px;font-size:46px;font-weight:900;white-space:nowrap}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="shots"></div>
+  <div id="outro">
+    <img class="logo" id="oLogo" src="assets/logo-vertical-lockup.png">
+    <div class="ar" id="oAr">كندة للشحن والتخليص والنقل العام</div>
+    <div class="line" id="oLine"></div>
+    <div class="ct" id="oCt"><div>+964 780 727 1111</div><div>+964 770 903 1111</div><div class="w">kinda-log.com</div></div>
+    <div class="addr" id="oAddr">البصرة – العراق</div>
+    <div class="cta" id="oCta">تواصل معنا اليوم</div>
+  </div>
+  <div class="vign"></div>
+  <div class="grain" id="grain"></div>
+  <div id="hud">
+    <div id="prog"><i id="progi"></i></div>
+    <div id="wm"><img src="assets/logo-icon-mark.png"><div><span>KINDA</span><b>Logistics</b></div></div>
+  </div>
+</div>
+
+<script>
+const PIN=`<svg viewBox="0 0 24 24" fill="#E92317"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>`;
+// Each shot: photo, start, end, Ken Burns from->to [scale, x, y], chip, caption words (r = red), sub, pin, fact
+const SHOTS=[
+  {img:'ship',  s:0,   e:5.6, kb:[[1.05,0,-40],[1.22,0,40]],
+   chip:['01','الشحن الدولي'], cap:'كل يوم… حاويات تعبر البحر *نحو *العراق', sub:'نتابع شحنتك من ميناء التحميل حتى الوصول', pin:'في عرض البحر'},
+  {img:'crane2', s:5.2, e:11.4, kb:[[1.18,-30,0],[1.04,30,0]],
+   chip:['02','ميناء أم قصر'], cap:'الوصول إلى *أكبر *موانئ *العراق', sub:'الميناء العميق الوحيد في البلاد – محافظة البصرة', pin:'أم قصر · البصرة',
+   fact:['+20','رصيفاً للحاويات والبضائع العامة']},
+  {img:'crane',s:11,  e:16.4, kb:[[1.04,0,30],[1.2,-20,-30]],
+   chip:['03','الاستلام والمتابعة'], cap:'تفريغ الحاوية… *ونحن *معك *خطوة *بخطوة', sub:'تنسيق مباشر مع إدارة الميناء والخطوط الملاحية', pin:'ساحة الحاويات'},
+  {img:'stamp', s:16,  e:21.8, kb:[[1.22,0,0],[1.06,0,0]],
+   chip:['04','التخليص الجمركي'], cap:'أوراقك كاملة… *ومعاملتك *أسرع', sub:'إعداد البيانات الجمركية ومتابعة الفحص والرسوم', pin:'الكمرك'},
+  {img:'road',  s:21.4,e:27.4, kb:[[1.06,0,60],[1.25,0,-60]],
+   chip:['05','النقل البري'], cap:'من البصرة… *إلى *كل *محافظات *العراق', sub:'شاحنات ونقل عام حسب حجم ونوع بضاعتك', pin:'الطريق السريع'},
+  {img:'warehouse',s:27,e:32.6,kb:[[1.2,20,0],[1.05,-20,0]],
+   chip:['06','التسليم'], cap:'حتى تصل بضاعتك *إلى *مخزنك', sub:'استلام موقّع… ومهمة مكتملة', pin:'مخزنك'},
+];
+const OUTRO_S=32.2, DURATION=39;
+const shotsEl=document.getElementById('shots');
+SHOTS.forEach((sh,i)=>{
+  const words=sh.cap.split(' ').map(w=>w.startsWith('*')?`<span class="w r">${w.slice(1)}</span>`:`<span class="w">${w}</span>`).join(' ');
+  shotsEl.insertAdjacentHTML('beforeend',`
+  <section class="shot" id="sh${i}">
+    <div class="bg" style="background-image:url(photos/${sh.img}.jpg)"></div>
+    <div class="shade"></div>
+    <div class="pin">${PIN}<span>${sh.pin}</span></div>
+    ${sh.fact?`<div class="fact"><div class="big">${sh.fact[0]}</div><div class="s">${sh.fact[1]}</div></div>`:''}
+    <div class="chip"><span class="num">${sh.chip[0]}</span><span class="lbl">${sh.chip[1]}</span></div>
+    <div class="cap">${words}</div>
+    <div class="sub">${sh.sub}</div>
+  </section>`);
+});
+
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const P=(t,s,d)=>clamp((t-s)/d);
+const oc=x=>1-Math.pow(1-x,3);
+const io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const ob=x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const $=id=>document.getElementById(id);
+const lerp=(a,b,k)=>a+(b-a)*k;
+
+function render(t){
+  SHOTS.forEach((sh,i)=>{
+    const el=$('sh'+i);
+    const vin = i===0 ? P(t,0,0.6) : io(P(t,sh.s,0.5));
+    const vout= 1-io(P(t,sh.e-0.5,0.5));
+    const v=Math.min(vin,vout);
+    el.style.display=v<=0.001?'none':'block';
+    el.style.opacity=v;
+    const k=clamp((t-sh.s)/(sh.e-sh.s));
+    const [a,b]=sh.kb;
+    el.querySelector('.bg').style.transform=`scale(${lerp(a[0],b[0],k)}) translate(${lerp(a[1],b[1],k)}px,${lerp(a[2],b[2],k)}px)`;
+    // text
+    const ts=sh.s+(i===0?0.5:0.55);
+    const ck=oc(P(t,ts,0.5));
+    const chip=el.querySelector('.chip'); chip.style.opacity=ck; chip.style.transform=`translateX(${(1-ck)*-60}px)`;
+    [...el.querySelectorAll('.cap .w')].forEach((w,j)=>{
+      const wk=P(t,ts+0.25+j*0.12,0.45);
+      w.style.opacity=clamp(wk*1.8);
+      w.style.transform=`translateY(${(1-oc(wk))*60}px)`;
+      w.style.filter=`blur(${(1-wk)*8}px)`;
+    });
+    const sk=oc(P(t,ts+1.0,0.6));
+    const sub=el.querySelector('.sub'); sub.style.opacity=sk; sub.style.transform=`translateY(${(1-sk)*30}px)`;
+    const pk=ob(P(t,ts+0.2,0.5));
+    const pin=el.querySelector('.pin'); pin.style.opacity=clamp(pk); pin.style.transform=`scale(${0.7+0.3*pk})`;
+    const f=el.querySelector('.fact');
+    if(f){const fk=ob(P(t,ts+1.3,0.55)); f.style.opacity=clamp(fk); f.style.transform=`scale(${0.6+0.4*fk}) rotate(${(1-clamp(fk))*-6}deg)`;
+      const n=Math.round(20*oc(P(t,ts+1.3,1.0))); f.querySelector('.big').textContent='+'+n;}
+  });
+  // outro
+  const o=$('outro'); const ov=io(P(t,OUTRO_S,0.6));
+  o.style.display=ov<=0.001?'none':'block'; o.style.opacity=ov;
+  const lk=P(t,OUTRO_S+0.3,0.9);
+  $('oLogo').style.opacity=clamp(lk*2); $('oLogo').style.transform=`scale(${0.65+0.35*ob(lk)})`;
+  const tx=(id,s)=>{const k=oc(P(t,s,0.6)); $(id).style.opacity=k; $(id).style.transform=($(id).id==='oCta'?'translateX(-50%) ':'')+`translateY(${(1-k)*40}px)`;};
+  tx('oAr',OUTRO_S+1.0); tx('oCt',OUTRO_S+1.5); tx('oAddr',OUTRO_S+1.9); tx('oCta',OUTRO_S+2.3);
+  $('oCta').style.transform=`translateX(-50%) translateY(${(1-oc(P(t,OUTRO_S+2.3,0.6)))*40}px) scale(${1+0.03*Math.sin(Math.max(0,t-OUTRO_S-3)*5)})`;
+  $('oLine').style.width=(oc(P(t,OUTRO_S+1.2,0.6))*300)+'px';
+  // hud
+  $('hud').style.opacity=1-ov;
+  $('progi').style.width=(clamp(t/OUTRO_S)*100)+'%';
+  const fr=Math.floor(t*24);
+  $('grain').style.transform=`translate(${(fr*137)%100-50}px,${(fr*71)%100-50}px)`;
+}
+window.render=render; window.DURATION=DURATION;
+if(!location.search.includes('render')){const t0=performance.now();(function L(){render(((performance.now()-t0)/1000)%DURATION);requestAnimationFrame(L)})();} else render(0);
+</script>
+</body>
+</html>
